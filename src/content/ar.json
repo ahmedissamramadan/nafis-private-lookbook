@@ -58,7 +58,12 @@
       "macro": "لقطة الحِرفة"
     },
     "placeholderBadge": "لوحة توضيحية",
-    "inProduction": "قيد التصوير"
+    "inProduction": "قيد التصوير",
+    "inspect": "معاينة مكبّرة",
+    "zoomIn": "تكبير",
+    "zoomOut": "تصغير",
+    "next": "التالي",
+    "prev": "السابق"
   },
   "ritual": {
     "eyebrow": "طقس التخصيص",

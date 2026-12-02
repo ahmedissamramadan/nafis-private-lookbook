@@ -40,7 +40,7 @@ export function Nav() {
       <nav
         aria-label="Primary"
         className={`fixed inset-x-0 top-0 z-40 h-[72px] transition-colors duration-300 ${
-          scrolled ? 'bg-obsidian/95 border-b border-plaster/20' : 'bg-transparent'
+          scrolled ? 'bg-obsidian/95 border-b border-plaster/20' : 'bg-obsidian/75'
         }`}
       >
         <div className="container-x flex h-full items-center justify-between">

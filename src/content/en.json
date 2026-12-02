@@ -58,7 +58,12 @@
       "macro": "Craft macro"
     },
     "placeholderBadge": "Illustrative placeholder",
-    "inProduction": "In production"
+    "inProduction": "In production",
+    "inspect": "Inspect detail",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "next": "Next",
+    "prev": "Previous"
   },
   "ritual": {
     "eyebrow": "The Ritual",

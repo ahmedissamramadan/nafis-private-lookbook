@@ -108,27 +108,30 @@
       },
       "editionCap": 3,
       "allocated": 1,
-      "proposed": ["construction", "shoulder", "pockets", "lining"],
+      "proposed": [],
       "images": {
         "hero": {
-          "placeholder": true,
-          "shot": {
-            "ar": "سترة سهرة من المخمل الحريري بلون الأوبسيديان بياقة شال من الغروغران المطفي، على الموديل الثابت داخل بيئة الترافرتين والجوز المدخن.",
-            "en": "Obsidian silk velvet dinner jacket with a matte grosgrain shawl lapel, worn by the house model in the travertine and smoked walnut setting."
+          "src": "/assets/pieces/02_obsidian_nocturne/hero",
+          "focal": "50% 15%",
+          "alt": {
+            "ar": "مقتنٍ يرتدي سترة سكون المخمل الحريري بلون الأوبسيديان بياقة شال من الغروغران المطفي",
+            "en": "A collector wearing the Obsidian Nocturne silk velvet dinner jacket with a matte grosgrain shawl lapel"
           }
         },
         "blueprint": {
-          "placeholder": true,
-          "shot": {
-            "ar": "رسم تقني مسطح للأمام والخلف: زر واحد مكسو بالحرير، ظهر بلا فتحات، وبنطلون بشريط حريري جانبي.",
-            "en": "Front and back technical flat: single silk-covered button, ventless back, trousers with a single silk side stripe."
+          "src": "/assets/pieces/02_obsidian_nocturne/blueprint",
+          "focal": "50% 50%",
+          "alt": {
+            "ar": "الرسم التقني الأمامي والخلفي لبدلة سكون المخمل",
+            "en": "Front and back technical flat of Obsidian Nocturne"
           }
         },
         "macro": {
-          "placeholder": true,
-          "shot": {
-            "ar": "لقطة ماكرو لالتقاء المخمل الحريري بحرير الغروغران عند الياقة، والزر المكسو بالحرير.",
-            "en": "Macro of silk velvet meeting grosgrain at the lapel, and the silk-covered button."
+          "src": "/assets/pieces/02_obsidian_nocturne/macro",
+          "focal": "50% 50%",
+          "alt": {
+            "ar": "لقطة مقربة لالتقاء المخمل الحريري بياقة الغروغران والزر المكسو بالحرير",
+            "en": "Close-up of the obsidian silk velvet meeting the matte grosgrain shawl lapel and silk-covered button"
           }
         }
       },
@@ -184,27 +187,30 @@
       },
       "editionCap": 5,
       "allocated": 2,
-      "proposed": ["pockets", "lining"],
+      "proposed": [],
       "images": {
         "hero": {
-          "placeholder": true,
-          "shot": {
-            "ar": "سترة غير مهيكلة من الكشمير الخالص بلون الجوز المدخن فوق تريكو رمادي دافئ، على الموديل الثابت في البيئة نفسها.",
-            "en": "Unconstructed pure cashmere jacket in smoked walnut over warm grey knitwear, worn by the house model in the same setting."
+          "src": "/assets/pieces/03_smoked_cashmere/hero",
+          "focal": "50% 15%",
+          "alt": {
+            "ar": "مقتنٍ يرتدي سترة الوقار الدافئ من الكشمير الخالص بلون الجوز المدخن فوق تريكو رمادي دافئ",
+            "en": "A collector wearing The Smoked Cashmere unconstructed jacket in smoked walnut over warm grey knitwear"
           }
         },
         "blueprint": {
-          "placeholder": true,
-          "shot": {
-            "ar": "رسم تقني مسطح: كتف نابوليتاني طبيعي، ياقة بشق 9 سم، زرّان، وبنطلون فلانيل بثنية سفلية 4.5 سم.",
-            "en": "Technical flat: natural Neapolitan shoulder, 9 cm notch lapel, two buttons, flannel trousers with a 4.5 cm turn-up."
+          "src": "/assets/pieces/03_smoked_cashmere/blueprint",
+          "focal": "50% 50%",
+          "alt": {
+            "ar": "الرسم التقني الأمامي والخلفي لبدلة الوقار الدافئ من الكشمير",
+            "en": "Front and back technical flat of The Smoked Cashmere"
           }
         },
         "macro": {
-          "placeholder": true,
-          "shot": {
-            "ar": "لقطة ماكرو لوبر الكشمير وزر القرن المطفي تحت ضوء جانبي هادئ.",
-            "en": "Macro of the cashmere nap and matte horn button under quiet side light."
+          "src": "/assets/pieces/03_smoked_cashmere/macro",
+          "focal": "50% 50%",
+          "alt": {
+            "ar": "لقطة مقربة لوبر الكشمير الخالص بوزن 340 جراماً والغرزة اليدوية وزر القرن المطفي",
+            "en": "Close-up of the 340 GSM smoked walnut cashmere nap, hand-pick stitching and matte horn button"
           }
         }
       },

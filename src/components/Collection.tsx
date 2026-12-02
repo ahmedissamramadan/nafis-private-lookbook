@@ -1,9 +1,11 @@
 import { useRef, useState } from 'react';
 import { m, useReducedMotion } from 'motion/react';
 import collection from '../content/collection.json';
+import manifest from '../content/image-manifest.json';
 import { useLang } from '../i18n/LanguageProvider';
 import { AtelierDrawer, type PieceData } from './AtelierDrawer';
 import { EditionGauge } from './EditionGauge';
+import { Lightbox, type LightboxItem } from './Lightbox';
 import { PlaceholderPanel } from './PlaceholderPanel';
 import { ResponsiveImage } from './ResponsiveImage';
 import { Reveal } from './Reveal';
@@ -17,13 +19,55 @@ type ImageSlot = {
   shot?: { ar: string; en: string };
 };
 
+type ManifestEntry = { w: number; h: number; widths: number[] };
+const manifestMap = manifest as Record<string, ManifestEntry>;
+
+function getFullSrc(base: string): string {
+  const entry = manifestMap[base];
+  const maxW = entry ? entry.widths[entry.widths.length - 1] : 1200;
+  return `${base.replace(/^\//, '')}-${maxW}.jpg`;
+}
+
 export function Collection() {
   const { t, L } = useLang();
   const reduced = useReducedMotion();
   const [activePiece, setActivePiece] = useState<PieceData | null>(null);
+  const [lightboxItems, setLightboxItems] = useState<LightboxItem[]>([]);
+  const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
   const triggerRef = useRef<HTMLButtonElement | null>(null);
 
-  const renderSlot = (slot: ImageSlot, shotTitle: string, aspectClass: string, sizes: string) => {
+  const openLightbox = (piece: (typeof collection.pieces)[number], clickedSlot: 'hero' | 'blueprint' | 'macro') => {
+    const order: Array<'hero' | 'blueprint' | 'macro'> = ['hero', 'blueprint', 'macro'];
+    const items: LightboxItem[] = [];
+    let targetIdx = 0;
+
+    for (const key of order) {
+      const slot = piece.images[key] as ImageSlot;
+      if (slot && !slot.placeholder && slot.src) {
+        if (key === clickedSlot) targetIdx = items.length;
+        items.push({
+          src: getFullSrc(slot.src),
+          alt: L(slot.alt!),
+          caption: t.collection.shots[key],
+          pieceName: L(piece.name),
+        });
+      }
+    }
+    if (items.length > 0) {
+      setLightboxItems(items);
+      setLightboxIdx(targetIdx);
+    }
+  };
+
+  const renderSlot = (
+    piece: (typeof collection.pieces)[number],
+    slotKey: 'hero' | 'blueprint' | 'macro',
+    aspectClass: string,
+    sizes: string
+  ) => {
+    const slot = piece.images[slotKey] as ImageSlot;
+    const shotTitle = t.collection.shots[slotKey];
+
     const content = slot.placeholder ? (
       <PlaceholderPanel
         shotTitle={shotTitle}
@@ -31,14 +75,23 @@ export function Collection() {
         aspectClass={aspectClass}
       />
     ) : (
-      <div className={aspectClass}>
+      <button
+        type="button"
+        onClick={() => openLightbox(piece, slotKey)}
+        aria-label={`${L(piece.name)} - ${shotTitle} (${t.collection.inspect})`}
+        className={`group relative block w-full overflow-hidden text-start cursor-zoom-in ${aspectClass}`}
+      >
         <ResponsiveImage
           base={slot.src!}
           alt={L(slot.alt!)}
           sizes={sizes}
           focal={slot.focal}
+          className="transition-transform duration-700 ease-out group-hover:scale-[1.02]"
         />
-      </div>
+        <span className="pointer-events-none absolute bottom-3 end-3 bg-obsidian/80 border border-plaster/30 px-3 py-1 eyebrow text-ivory opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300">
+          {t.collection.inspect}
+        </span>
+      </button>
     );
 
     return (
@@ -69,25 +122,10 @@ export function Collection() {
         const reverseOrder = idx === 1;
         const imagesCol = (
           <div className="lg:col-span-7 flex flex-col gap-8">
-            {renderSlot(
-              piece.images.hero as ImageSlot,
-              t.collection.shots.hero,
-              'aspect-[3/4]',
-              '(min-width: 1024px) 55vw, 100vw'
-            )}
+            {renderSlot(piece, 'hero', 'aspect-[3/4]', '(min-width: 1024px) 55vw, 100vw')}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {renderSlot(
-                piece.images.blueprint as ImageSlot,
-                t.collection.shots.blueprint,
-                'aspect-[4/3]',
-                '(min-width: 1024px) 26vw, 100vw'
-              )}
-              {renderSlot(
-                piece.images.macro as ImageSlot,
-                t.collection.shots.macro,
-                'aspect-[4/3]',
-                '(min-width: 1024px) 26vw, 100vw'
-              )}
+              {renderSlot(piece, 'blueprint', 'aspect-[4/3]', '(min-width: 1024px) 26vw, 100vw')}
+              {renderSlot(piece, 'macro', 'aspect-[4/3]', '(min-width: 1024px) 26vw, 100vw')}
             </div>
           </div>
         );
@@ -145,6 +183,13 @@ export function Collection() {
         piece={activePiece}
         onClose={() => setActivePiece(null)}
         triggerRef={triggerRef}
+      />
+
+      <Lightbox
+        items={lightboxItems}
+        index={lightboxIdx}
+        onChangeIndex={setLightboxIdx}
+        onClose={() => setLightboxIdx(null)}
       />
     </section>
   );

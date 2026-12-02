@@ -123,22 +123,14 @@ export function AtelierDrawer({ piece, onClose, triggerRef }: AtelierDrawerProps
             </div>
 
             <dl>
-              {ATELIER_KEYS.map((key) => {
-                const isProposed = piece.proposed.includes(key);
-                return (
-                  <div key={key} className="border-b border-plaster/20 py-5">
-                    <dt className="flex items-center gap-3 mb-2">
-                      <span className="eyebrow text-plaster">{t.collection.labels[key]}</span>
-                      {isProposed && (
-                        <span className="eyebrow text-plaster/70 border border-plaster/30 px-2 py-0.5">
-                          {t.collection.proposed}
-                        </span>
-                      )}
-                    </dt>
-                    <dd className="f-body text-ivory">{L(piece.atelier[key])}</dd>
-                  </div>
-                );
-              })}
+              {ATELIER_KEYS.map((key) => (
+                <div key={key} className="border-b border-plaster/20 py-5">
+                  <dt className="mb-2">
+                    <span className="eyebrow text-plaster">{t.collection.labels[key]}</span>
+                  </dt>
+                  <dd className="f-body text-ivory">{L(piece.atelier[key])}</dd>
+                </div>
+              ))}
             </dl>
           </m.div>
         </div>

@@ -114,7 +114,7 @@ export function Concierge() {
                 id="c-city"
                 value={city}
                 onChange={(e) => setCity(e.target.value)}
-                className="w-full appearance-none bg-transparent border-0 border-b border-plaster/40 focus:border-gold outline-none py-3 pe-8 f-body text-ivory cursor-pointer"
+                className="w-full appearance-none [-webkit-appearance:none] [-moz-appearance:none] bg-none bg-transparent border-0 border-b border-plaster/40 focus:border-gold outline-none py-3 pe-8 f-body text-ivory cursor-pointer"
               >
                 {t.concierge.cities.map((c) => (
                   <option key={c} value={c} className="bg-obsidian text-ivory">
@@ -133,7 +133,7 @@ export function Concierge() {
                 id="c-piece"
                 value={piece}
                 onChange={(e) => setPiece(e.target.value)}
-                className="w-full appearance-none bg-transparent border-0 border-b border-plaster/40 focus:border-gold outline-none py-3 pe-8 f-body text-ivory cursor-pointer"
+                className="w-full appearance-none [-webkit-appearance:none] [-moz-appearance:none] bg-none bg-transparent border-0 border-b border-plaster/40 focus:border-gold outline-none py-3 pe-8 f-body text-ivory cursor-pointer"
               >
                 {pieceOptions.map((opt) => (
                   <option key={opt} value={opt} className="bg-obsidian text-ivory">
@@ -152,7 +152,7 @@ export function Concierge() {
                 id="c-time"
                 value={time}
                 onChange={(e) => setTime(e.target.value)}
-                className="w-full appearance-none bg-transparent border-0 border-b border-plaster/40 focus:border-gold outline-none py-3 pe-8 f-body text-ivory cursor-pointer"
+                className="w-full appearance-none [-webkit-appearance:none] [-moz-appearance:none] bg-none bg-transparent border-0 border-b border-plaster/40 focus:border-gold outline-none py-3 pe-8 f-body text-ivory cursor-pointer"
               >
                 {t.concierge.times.map((tm) => (
                   <option key={tm} value={tm} className="bg-obsidian text-ivory">

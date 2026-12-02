@@ -25,5 +25,59 @@
       768,
       1200
     ]
+  },
+  "/assets/pieces/02_obsidian_nocturne/blueprint": {
+    "w": 1200,
+    "h": 896,
+    "widths": [
+      480,
+      768,
+      1200
+    ]
+  },
+  "/assets/pieces/02_obsidian_nocturne/hero": {
+    "w": 896,
+    "h": 1200,
+    "widths": [
+      480,
+      768,
+      896
+    ]
+  },
+  "/assets/pieces/02_obsidian_nocturne/macro": {
+    "w": 1200,
+    "h": 896,
+    "widths": [
+      480,
+      768,
+      1200
+    ]
+  },
+  "/assets/pieces/03_smoked_cashmere/blueprint": {
+    "w": 1200,
+    "h": 896,
+    "widths": [
+      480,
+      768,
+      1200
+    ]
+  },
+  "/assets/pieces/03_smoked_cashmere/hero": {
+    "w": 896,
+    "h": 1200,
+    "widths": [
+      480,
+      768,
+      896
+    ]
+  },
+  "/assets/pieces/03_smoked_cashmere/macro": {
+    "w": 1200,
+    "h": 896,
+    "widths": [
+      480,
+      768,
+      1200
+    ]
   }
 }
