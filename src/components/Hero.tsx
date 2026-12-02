@@ -17,7 +17,7 @@ export function Hero() {
         <video
           className="absolute inset-0 h-full w-full object-cover"
           src={collection.heroFilm}
-          poster="/assets/pieces/01_midnight_accord/hero-896.jpg"
+          poster="assets/pieces/01_midnight_accord/hero-896.jpg"
           muted
           loop
           playsInline
@@ -26,7 +26,7 @@ export function Hero() {
         <div className="absolute inset-0 bg-obsidian/40" aria-hidden="true" />
         <div className="relative z-10 container-x text-center flex flex-col items-center">
           <Reveal>
-            <img src="/assets/brand/nun-needle-gold.svg" alt={t.meta.title} className="h-16 w-auto mb-8 mx-auto" />
+            <img src="assets/brand/nun-needle-gold.svg" alt={t.meta.title} className="h-16 w-auto mb-8 mx-auto" />
           </Reveal>
           <Reveal delay={0.12}>
             <h1 className="f-display display-l text-ivory max-w-[16ch] mb-10">{t.hero.line}</h1>
@@ -52,7 +52,7 @@ export function Hero() {
         <div className="bg-obsidian/45 p-6 lg:bg-transparent lg:p-0">
           <Reveal>
             <img
-              src="/assets/brand/nun-needle-gold.svg"
+              src="assets/brand/nun-needle-gold.svg"
               alt={t.meta.title}
               className="h-14 lg:h-16 w-auto mb-8"
             />

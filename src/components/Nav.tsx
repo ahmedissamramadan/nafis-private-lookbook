@@ -46,7 +46,7 @@ export function Nav() {
         <div className="container-x flex h-full items-center justify-between">
           <a href="#top" className="inline-flex items-center" aria-label={t.meta.title}>
             <img
-              src="/assets/brand/nun-needle-gold.svg"
+              src="assets/brand/nun-needle-gold.svg"
               alt={t.meta.title}
               className="h-7 w-auto"
             />
@@ -92,7 +92,7 @@ export function Nav() {
           className="fixed inset-0 z-50 bg-obsidian flex flex-col justify-between p-8"
         >
           <div className="flex items-center justify-between">
-            <img src="/assets/brand/nun-needle-gold.svg" alt={t.meta.title} className="h-7 w-auto" />
+            <img src="assets/brand/nun-needle-gold.svg" alt={t.meta.title} className="h-7 w-auto" />
             <button
               type="button"
               onClick={() => setMenuOpen(false)}

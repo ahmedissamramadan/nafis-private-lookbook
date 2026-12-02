@@ -6,7 +6,7 @@ export function Footer() {
   return (
     <footer className="border-t border-plaster/20 py-14">
       <div className="container-x flex flex-col md:flex-row items-center justify-between gap-6">
-        <img src="/assets/brand/nun-needle-gold.svg" alt={t.meta.title} className="h-6 w-auto" />
+        <img src="assets/brand/nun-needle-gold.svg" alt={t.meta.title} className="h-6 w-auto" />
         <p className="eyebrow text-plaster">{t.footer.appointment}</p>
         <p className="eyebrow text-plaster">{t.footer.cities}</p>
         <button

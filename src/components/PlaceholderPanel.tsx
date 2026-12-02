@@ -21,7 +21,7 @@ export function PlaceholderPanel({
       className={`relative flex flex-col justify-between bg-walnut border border-plaster/20 p-6 md:p-8 ${aspectClass}`}
     >
       <img
-        src="/assets/brand/nun-needle-gold.svg"
+        src="assets/brand/nun-needle-gold.svg"
         alt=""
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 m-auto h-16 w-auto opacity-[0.12]"
