@@ -1,0 +1,35 @@
+================================================================================
+دار نفيس للأزياء الرجالية الفائقة الفخامة (NAFIS BESPOKE MAISON)
+إصدار «الميثاق الليلي» (The Midnight Accord) | مجموعة الهيبة الهادئة، شتاء 2026
+الشعار المعتمد: شعار النون والإبرة (Nun & Tailoring Needle)
+================================================================================
+
+[1] DIGITAL LOOKBOOK COPY (نص الكتالوج الرقمي المغلق)
+--------------------------------------------------------------------------------
+صُمم إصدار «الميثاق الليلي» لمن يدرك أن الحضور الحقيقي لا يحتاج إلى ضجيج. من صوف Super 160s إيطالي منسوج في بييلا بوزن 290 جراماً ولمسة مطفية عميقة، تُبنى كل قطعة بالكامل على حشو شعر الخيل العائم بياقة مدببة عريضة وعروة ميلانية مخيطة باليد. خمس قطع مرقّمة فقط تحمل داخل بطانتها ختم النون والإبرة واسم مقتنيها، ولن يُعاد قص هذا القماش مرة أخرى. لطلب جلسة قياس خاصة والاطلاع على عينة القماش، يُرجى التواصل مع مكتب الكونسيرج لتحديد موعد مغلق.
+
+[2] PRIVATE CONCIERGE OUTREACH (رسالة الكونسيرج الشخصية - واتساب)
+--------------------------------------------------------------------------------
+تحية طيبة أستاذ [الاسم]،
+أتواصل معكم شخصياً من مكتب المقتنين في دار «نفيس» لإبلاغكم بفتح باب التخصيص المسبق لإصدار «الميثاق الليلي» من مجموعة شتاء 2026، وهو إصدار مغلق يقتصر على 5 قطع مرقّمة فقط من صوف Super 160s الإيطالي باللون الكحلي الليلي.
+لقد أعددنا لحضرتكم صندوق العينات الخاص مع عينة القماش الأصلية ضمن قائمة محدودة من عشرين قيادياً تنفيذياً قبل إغلاق الحجز. يسعدنا تنسيق إرسال الصندوق إلى مكتبكم أو ترتيب زيارة سريعة من كبير الخياطين في الوقت الذي يناسبكم هذا الأسبوع.
+
+[3] THE SWATCH BOX CARD (نص بطاقة صندوق العينات)
+--------------------------------------------------------------------------------
+الميثاق الليلي | شتاء 2026
+صوف Super 160s إيطالي، 290 جراماً.
+خمس قطع مرقّمة فقط، قطعة واحدة لكل مقاس.
+هذه العينة محجوزة لمعاينتكم الشخصية. لتخصيص رقمكم في الإصدار، تواصلوا مباشرة مع مستشاركم الخاص في «نفيس».
+
+================================================================================
+SYNCHRONIZED IMAGE PROMPTS (أوامر التوليد البصري المتزامنة)
+================================================================================
+
+[PROMPT A - TECHNICAL FLAT BLUEPRINT]
+Precision flat technical fashion illustration blueprint showing front view and back view side by side of an ultra-luxury bespoke men's double-breasted suit on a pure stark white background (#FFFFFF). Deep midnight navy (#0F1726) matte Super 160s wool fabric. Jacket features a structured 6x2 double-breasted front closure with exactly 6 matte dark horn buttons (two working fastening buttons), sharp 9.5 cm wide peak lapels with a single fine tonal Milanese buttonhole on the left lapel, soft structured Savile Row shoulders with subtle roped sleeveheads, one curved Barchetta chest pocket, two straight flapless jetted hip pockets, four working cuff buttons on each sleeve, and clean double side vents on the back view. Tailored high-rise trousers feature single forward pleats, beltless side adjusters on the waistband, clean tapered legs, and 4.5 cm turn-up cuffs. Crisp architectural black ink CAD linework with accurate flat color fill, exact symmetry, studio technical flat presentation. Negative Constraints: No distorted buttons, no extra lapels, no melted stitching, no floating seams, no neon colors, no visible brand logos, no text watermarks, no overly tight skinny fit, no synthetic shiny polyester sheen.
+
+[PROMPT B - HERO EDITORIAL LOOKBOOK]
+Editorial full-length luxury menswear lookbook photograph of a distinguished Middle Eastern executive man in his late 30s to early 40s, sharp composed features, neatly groomed short dark beard, confident calm posture, tailored fit. He is wearing a bespoke deep midnight navy (#0F1726) Super 160s matte birdseye wool 6x2 double-breasted suit with crisp 9.5 cm wide peak lapels, a hand-sewn tonal Milanese buttonhole on the left lapel, soft structured Savile Row shoulders, exactly 6 matte dark horn front buttons, a curved Barchetta chest pocket, straight flapless jetted hip pockets, and four matte horn cuff buttons. Paired with matching deep midnight navy beltless tailored trousers with single forward pleats and 4.5 cm turn-up cuffs, a crisp matte white poplin dress shirt, a dark navy woven silk grenadine tie, and black calfskin Oxford shoes. Minimalist ultra-luxury architectural interior with dark travertine stone, smoked walnut wood paneling, and muted warm-grey plaster walls. Soft architectural chiaroscuro lighting, natural side-window directional light, subtle shadows, rich fabric texture visibility. Shot on Hasselblad X2D 100C, 85mm f/2.8 lens, editorial medium-format depth of field, muted refined color grading, crisp fabric weave micro-contrast, zero artificial gloss. Negative Constraints: No distorted buttons, no extra lapels, no melted stitching, no floating seams, no neon colors, no visible brand logos, no text watermarks, no overly tight skinny fit, no synthetic shiny polyester sheen.
+
+[PROMPT C - MACRO CRAFTSMANSHIP SHOT]
+Extreme close-up macro craftsmanship photograph (100mm macro lens) focusing on the left chest, 9.5 cm peak lapel roll, and upper double-breasted button stance of a bespoke deep midnight navy (#0F1726) Super 160s matte birdseye wool suit jacket. Crisp visible micro-texture of fine Italian merino wool weave, hand-pick stitched lapel edge, intricate raised hand-sewn tonal silk Milanese buttonhole on the peak lapel, subtle curve of the Barchetta chest pocket, and the organic grain of matte dark natural horn buttons in a 6x2 configuration. Soft architectural chiaroscuro lighting, natural side-window directional light skimming across the cloth to reveal hand-stitching relief and wool depth, dark travertine and smoked walnut background softly blurred. Shot on Hasselblad X2D 100C, 100mm macro lens at f/4, editorial medium-format depth of field, muted refined color grading, crisp fabric weave micro-contrast, zero artificial gloss. Negative Constraints: No distorted buttons, no extra lapels, no melted stitching, no floating seams, no neon colors, no visible brand logos, no text watermarks, no overly tight skinny fit, no synthetic shiny polyester sheen.

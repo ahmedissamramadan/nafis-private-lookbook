@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نفيس | NAFIS Ultra-Luxury Bespoke Menswear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+</head>
+<body>
+  <!-- Cinematic Preloader Curtain -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-inner">
+      <img src="assets/nafis_icon_gold.png" alt="NAFIS Seal" class="preloader-icon" />
+      <div class="preloader-line"><span></span></div>
+      <p class="preloader-text">NAFIS · نفيس</p>
+    </div>
+  </div>
+  <header class="navbar">
+    <div class="nav-brand">
+      <img src="assets/nafis_logo_gold.png" alt="NAFIS نفيس" style="height: 36px; width: auto; object-fit: contain;" />
+    </div>
+    <nav class="nav-links">
+      <a href="#philosophy" data-ar="الفلسفة" data-en="Philosophy">الفلسفة</a>
+      <a href="#lookbook" data-ar="المجموعة الافتتاحية" data-en="The Collection">المجموعة الافتتاحية</a>
+      <a href="#concierge" data-ar="طلب موعد خاص" data-en="Private Allocation">طلب موعد خاص</a>
+      <button id="langToggle" class="lang-btn" type="button">EN</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <img src="assets/nafis_icon_gold.png" alt="NAFIS Seal" style="height: 72px; width: auto; margin-bottom: 1.5rem; opacity: 0.9;" />
+      <p class="hero-kicker" data-ar="دار التخصيص المغلقة · القاهرة 2026" data-en="PRIVATE ALLOCATION HOUSE · CAIRO 2026">دار التخصيص المغلقة · القاهرة 2026</p>
+      <h1 class="hero-title" data-ar="الهيبة لا تُعلن عن نفسها. تُفصّل لك وحدك." data-en="Authority never announces itself. It is tailored for you alone.">الهيبة لا تُعلن عن نفسها. تُفصّل لك وحدك.</h1>
+      <p class="hero-sub" data-ar="مجموعة «الوقار الصامت» | 6 قطع مرقمة بإصدار محدود للغاية" data-en="The Quiet Authority Collection | 6 Numbered Bespoke Allocations">مجموعة «الوقار الصامت» | 6 قطع مرقمة بإصدار محدود للغاية</p>
+      <a href="#lookbook" class="btn-gold" data-ar="استعراض المعرض المغلق" data-en="Enter Private Lookbook">استعراض المعرض المغلق</a>
+    </div>
+  </section>
+
+  <section id="philosophy" class="philosophy-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-ar="دستور نفيس" data-en="THE NAFIS CONSTITUTION">دستور نفيس</span>
+        <h2 data-ar="الفخامة الصامتة والندرة المطلقة" data-en="Quiet Luxury & Strict Scarcity">الفخامة الصامتة والندرة المطلقة</h2>
+      </div>
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <svg class="pillar-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          <h3>01</h3>
+          <h4 data-ar="صفر شعارات خارجية" data-en="Zero External Logos">صفر شعارات خارجية</h4>
+          <p data-ar="الهيبة نابعة من استقامة الكتف، ثقل الصوف الإيطالي النادر، والغرزة اليدوية المخفية." data-en="Presence comes from shoulder architecture, rare Italian wool weight, and hand-stitched details.">الهيبة نابعة من استقامة الكتف، ثقل الصوف الإيطالي النادر، والغرزة اليدوية المخفية.</p>
+        </div>
+        <div class="pillar-card">
+          <svg class="pillar-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          <h3>02</h3>
+          <h4 data-ar="إصدارات مرقمة (1-of-5)" data-en="Numbered Editions (1-of-5)">إصدارات مرقمة (1-of-5)</h4>
+          <p data-ar="كل قطعة تحمل بطاقة داخلية مطرزة برقم الإصدار واسم المقتني لتبقى فريدة في خزانتك." data-en="Each piece carries an embroidered interior label with its edition number and patron's name.">كل قطعة تحمل بطاقة داخلية مطرزة برقم الإصدار واسم المقتني لتبقى فريدة في خزانتك.</p>
+        </div>
+        <div class="pillar-card">
+          <svg class="pillar-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <h3>03</h3>
+          <h4 data-ar="تخصيص بالمواعيد المغلقة" data-en="By Appointment Only">تخصيص بالمواعيد المغلقة</h4>
+          <p data-ar="لا تُعرض الأسعار للعامة. يتم القياس في مكتبك أو في صالتنا المغلقة عبر مكتب الكونسيرج." data-en="No public pricing. Private fittings are conducted at your office or our closed salon.">لا تُعرض الأسعار للعامة. يتم القياس في مكتبك أو في صالتنا المغلقة عبر مكتب الكونسيرج.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="lookbook" class="lookbook-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-ar="المعرض الرقمي الخاص" data-en="PRIVATE DIGITAL LOOKBOOK">المعرض الرقمي الخاص</span>
+        <h2 data-ar="مجموعة الوقار الصامت 2026" data-en="The Quiet Authority 2026">مجموعة الوقار الصامت 2026</h2>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all" data-ar="الكل (6)" data-en="All (6)">الكل (6)</button>
+        <button class="filter-btn" data-filter="The Boardroom" data-ar="خط مجالس الإدارة" data-en="The Boardroom">خط مجالس الإدارة</button>
+        <button class="filter-btn" data-filter="The Evening" data-ar="خط السهرة" data-en="The Evening">خط السهرة</button>
+        <button class="filter-btn" data-filter="The Private Leisure" data-ar="خط الرفاهية الخاصة" data-en="The Private Leisure">خط الرفاهية الخاصة</button>
+      </div>
+
+      <div id="suitsGrid" class="suits-grid"></div>
+    </div>
+  </section>
+
+  <section id="concierge" class="concierge-section">
+    <div class="container concierge-box">
+      <div class="section-header">
+        <span class="section-tag" data-ar="الكونسيرج الخاص" data-en="PRIVATE ALLOCATION CONCIERGE">الكونسيرج الخاص</span>
+        <h2 data-ar="طلب موعد قياس أو صندوق العينات" data-en="Request Private Fitting or Swatch Box">طلب موعد قياس أو صندوق العينات</h2>
+        <p data-ar="اختر نوع الاستشارة المطلوبة وسيتم توجيه طلبك مباشرة إلى مستشار نفيس الخاص." data-en="Select your preferred consultation and your request will be routed directly to our Private Concierge.">اختر نوع الاستشارة المطلوبة وسيتم توجيه طلبك مباشرة إلى مستشار نفيس الخاص.</p>
+      </div>
+
+      <form id="conciergeForm" class="concierge-form">
+        <div class="form-row">
+          <input type="text" id="clientName" required placeholder="الاسم الكامل / Full Name" />
+          <input type="text" id="clientTitle" placeholder="المنصب / الشركة (اختياري)" />
+        </div>
+        <div class="form-row">
+          <select id="requestType">
+            <option value="موعد قياس خاص (Private Fitting)">موعد قياس خاص (Private Fitting)</option>
+            <option value="طلب صندوق العينات (Swatch Box)">طلب صندوق العينات (Swatch Box)</option>
+          </select>
+          <select id="suitSelect">
+            <option value="المجموعة الكاملة">استعراض المجموعة الكاملة</option>
+            <option value="SUIT_01: السيادة الداكنة">SUIT_01: السيادة الداكنة</option>
+            <option value="SUIT_02: الرمادي المعماري">SUIT_02: الرمادي المعماري</option>
+            <option value="SUIT_03: الأوبسيديان الملكي">SUIT_03: الأوبسيديان الملكي</option>
+            <option value="SUIT_04: العاجي الليلي">SUIT_04: العاجي الليلي</option>
+            <option value="SUIT_05: كشمير الترافرتين">SUIT_05: كشمير الترافرتين</option>
+            <option value="SUIT_06: السنديان الصامت">SUIT_06: السنديان الصامت</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-gold full-width" data-ar="إرسال طلب التخصيص عبر WhatsApp Concierge" data-en="Send Request via WhatsApp Concierge">إرسال طلب التخصيص عبر WhatsApp Concierge</button>
+      </form>
+      <div id="conciergeOutput" class="concierge-output hidden"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>NAFIS | نفيس · CAIRO · BY APPOINTMENT ONLY · 2026</p>
+  </footer>
+
+  <!-- Suit Detail Modal -->
+  <div id="suitModal" class="modal hidden">
+    <div class="modal-content">
+      <button id="closeModal" class="modal-close" type="button">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+@import "tailwindcss";
+@import "@fontsource/amiri/400.css";
+@import "@fontsource/ibm-plex-sans-arabic/300.css";
+@import "@fontsource/ibm-plex-sans-arabic/400.css";
+@import "@fontsource/ibm-plex-sans-arabic/500.css";
+@import "@fontsource/cormorant-garamond/300.css";
+@import "@fontsource/cormorant-garamond/400.css";
+@import "@fontsource/inter/300.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+
+@theme {
+  --color-obsidian: #0B0C0E;
+  --color-navy: #0F1726;
+  --color-walnut: #3A322C;
+  --color-plaster: #8C857C;
+  --color-ivory: #EDE6DA;
+  --color-gold: #C7A340;
+}
+
+* {
+  border-radius: 0;
+}
+
+html {
+  background-color: #0B0C0E;
+  color: #EDE6DA;
+  scroll-behavior: smooth;
+}
+
+:focus-visible {
+  outline: 1px solid #C7A340;
+  outline-offset: 4px;
+}
+
+.f-display:lang(ar) {
+  font-family: "Amiri", serif;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.f-display:lang(en) {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 300;
+  line-height: 1.12;
+}
+
+.f-body:lang(ar) {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 400;
+  font-size: 1.0625rem;
+  line-height: 1.85;
+}
+
+.f-body:lang(en) {
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+:lang(en) .eyebrow {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.32em;
+}
+
+:lang(ar) .eyebrow {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.num {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 400;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.display-xl {
+  font-size: clamp(3rem, 6vw, 6.5rem);
+}
+
+.display-l {
+  font-size: clamp(2.25rem, 4vw, 4rem);
+}
+
+.display-m {
+  font-size: clamp(1.75rem, 2.6vw, 2.5rem);
+}
+
+.section {
+  padding-block: 88px;
+  scroll-margin-top: 72px;
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding-block: 112px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section {
+    padding-block: 160px;
+  }
+}
+
+.container-x {
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: clamp(24px, 6vw, 120px);
+}
+
+@keyframes heroScale {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.04);
+  }
+}
+
+.hero-scale {
+  animation: heroScale 20s linear forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-scale {
+    animation: none;
+  }
+}

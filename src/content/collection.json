@@ -1,0 +1,247 @@
+{
+  "_scarcityRationale": "see implementation_plan.md section 11",
+  "heroFilm": null,
+  "collection": {
+    "name": {
+      "ar": "الهيبة الهادئة",
+      "en": "Quiet Gravitas"
+    },
+    "season": {
+      "ar": "شتاء 2026",
+      "en": "Winter 2026"
+    }
+  },
+  "pieces": [
+    {
+      "id": "01_midnight_accord",
+      "number": "01",
+      "name": {
+        "ar": "الميثاق الليلي",
+        "en": "The Midnight Accord"
+      },
+      "line": {
+        "ar": "مجالس الإدارة",
+        "en": "Boardroom"
+      },
+      "intro": {
+        "ar": "لمن يدرك أن الحضور الحقيقي لا يحتاج إلى ضجيج. صوف إيطالي نادر، وبناء يدوي كامل، وخمس قطع فقط لن يُعاد قص قماشها.",
+        "en": "For those who know true presence needs no noise. Rare Italian cloth, full hand construction, and five pieces whose cloth will never be cut again."
+      },
+      "editionCap": 5,
+      "allocated": 3,
+      "proposed": [],
+      "images": {
+        "hero": {
+          "src": "/assets/pieces/01_midnight_accord/hero",
+          "focal": "50% 15%",
+          "alt": {
+            "ar": "مقتنٍ يرتدي بدلة الميثاق الليلي بصفين من الأزرار باللون الكحلي الليلي",
+            "en": "A collector wearing The Midnight Accord double-breasted suit in midnight navy"
+          }
+        },
+        "blueprint": {
+          "src": "/assets/pieces/01_midnight_accord/blueprint",
+          "focal": "50% 50%",
+          "alt": {
+            "ar": "الرسم التقني الأمامي والخلفي لبدلة الميثاق الليلي",
+            "en": "Front and back technical flat of The Midnight Accord"
+          }
+        },
+        "macro": {
+          "src": "/assets/pieces/01_midnight_accord/macro",
+          "focal": "50% 50%",
+          "alt": {
+            "ar": "لقطة مقربة للياقة المدببة والعروة الميلانية وأزرار القرن",
+            "en": "Close-up of the peak lapel, Milanese buttonhole and horn buttons"
+          }
+        }
+      },
+      "atelier": {
+        "fabric": {
+          "ar": "صوف ميرينو Super 160s بنسيج عين الطائر، 290 جراماً، منسوج في بييلا بلون كحلي ليلي مطفي.",
+          "en": "Super 160s birdseye merino wool, 290 GSM, woven in Biella, matte midnight navy."
+        },
+        "construction": {
+          "ar": "حشو كامل عائم من شعر الخيل، وفتحتان جانبيتان في الظهر.",
+          "en": "Full floating horsehair canvas, double side vents."
+        },
+        "shoulder": {
+          "ar": "كتف مهيكل بنعومة على طريقة سافيل رو.",
+          "en": "Softly structured Savile Row shoulder."
+        },
+        "lapel": {
+          "ar": "ياقة مدببة بعرض 9.5 سم بعروة ميلانية مخيطة باليد.",
+          "en": "9.5 cm peak lapel, hand-sewn Milanese buttonhole."
+        },
+        "closure": {
+          "ar": "صفّان من الأزرار 6×2 من القرن الداكن المطفي.",
+          "en": "6x2 double-breasted, matte dark horn buttons."
+        },
+        "pockets": {
+          "ar": "جيب صدري بارشيتا وجيبان جانبيان بحواف مخفية.",
+          "en": "Barchetta chest pocket, jetted hip pockets."
+        },
+        "lining": {
+          "ar": "بطانة بيمبرغ كوبرو تحمل ختم النون والإبرة ورقم الإصدار واسم المقتني.",
+          "en": "Bemberg cupro lining with the Nun & Needle seal, edition number and the collector's name."
+        },
+        "trousers": {
+          "ar": "خصر بلا حزام بمشابك جانبية، طية أمامية واحدة، وثنية سفلية 4.5 سم.",
+          "en": "Beltless waistband with side adjusters, single forward pleat, 4.5 cm turn-up."
+        }
+      }
+    },
+    {
+      "id": "02_obsidian_nocturne",
+      "number": "02",
+      "name": {
+        "ar": "سكون المخمل",
+        "en": "Obsidian Nocturne"
+      },
+      "line": {
+        "ar": "السهرة",
+        "en": "Evening"
+      },
+      "intro": {
+        "ar": "للمساءات التي تُذكر. مخمل حريري يمتص الضوء، وياقة شال هادئة، وثلاث قطع فقط.",
+        "en": "For evenings that are remembered. Silk velvet that absorbs the light, a quiet shawl lapel, and only three pieces."
+      },
+      "editionCap": 3,
+      "allocated": 1,
+      "proposed": ["construction", "shoulder", "pockets", "lining"],
+      "images": {
+        "hero": {
+          "placeholder": true,
+          "shot": {
+            "ar": "سترة سهرة من المخمل الحريري بلون الأوبسيديان بياقة شال من الغروغران المطفي، على الموديل الثابت داخل بيئة الترافرتين والجوز المدخن.",
+            "en": "Obsidian silk velvet dinner jacket with a matte grosgrain shawl lapel, worn by the house model in the travertine and smoked walnut setting."
+          }
+        },
+        "blueprint": {
+          "placeholder": true,
+          "shot": {
+            "ar": "رسم تقني مسطح للأمام والخلف: زر واحد مكسو بالحرير، ظهر بلا فتحات، وبنطلون بشريط حريري جانبي.",
+            "en": "Front and back technical flat: single silk-covered button, ventless back, trousers with a single silk side stripe."
+          }
+        },
+        "macro": {
+          "placeholder": true,
+          "shot": {
+            "ar": "لقطة ماكرو لالتقاء المخمل الحريري بحرير الغروغران عند الياقة، والزر المكسو بالحرير.",
+            "en": "Macro of silk velvet meeting grosgrain at the lapel, and the silk-covered button."
+          }
+        }
+      },
+      "atelier": {
+        "fabric": {
+          "ar": "مخمل حريري بلون الأوبسيديان.",
+          "en": "Obsidian silk velvet."
+        },
+        "construction": {
+          "ar": "حشو كامل عائم، وظهر بلا فتحات.",
+          "en": "Full floating canvas, ventless back."
+        },
+        "shoulder": {
+          "ar": "كتف طبيعي للسهرة بحشو خفيف.",
+          "en": "Natural evening shoulder, lightly padded."
+        },
+        "lapel": {
+          "ar": "ياقة شال بعرض 10 سم من حرير الغروغران المطفي.",
+          "en": "10 cm shawl lapel in matte silk grosgrain."
+        },
+        "closure": {
+          "ar": "زر واحد مكسو بالحرير.",
+          "en": "Single silk-covered button."
+        },
+        "pockets": {
+          "ar": "جيوب بحواف من الغروغران.",
+          "en": "Jetted pockets piped in grosgrain."
+        },
+        "lining": {
+          "ar": "بطانة بيمبرغ كوبرو سوداء بختم النون والإبرة.",
+          "en": "Black Bemberg cupro lining with the Nun & Needle seal."
+        },
+        "trousers": {
+          "ar": "بنطلون من صوف الباراثيا بشريط حريري جانبي واحد.",
+          "en": "Barathea trousers with a single silk side stripe."
+        }
+      }
+    },
+    {
+      "id": "03_smoked_cashmere",
+      "number": "03",
+      "name": {
+        "ar": "الوقار الدافئ",
+        "en": "The Smoked Cashmere"
+      },
+      "line": {
+        "ar": "الرفاهية الخاصة",
+        "en": "Private Leisure"
+      },
+      "intro": {
+        "ar": "للعطلات الخاصة والأسفار الطويلة. كشمير خالص بلا هيكل، يتحرك معكم كأنه جزء منكم.",
+        "en": "For private leisure and long journeys. Pure unconstructed cashmere that moves as if it were part of you."
+      },
+      "editionCap": 5,
+      "allocated": 2,
+      "proposed": ["pockets", "lining"],
+      "images": {
+        "hero": {
+          "placeholder": true,
+          "shot": {
+            "ar": "سترة غير مهيكلة من الكشمير الخالص بلون الجوز المدخن فوق تريكو رمادي دافئ، على الموديل الثابت في البيئة نفسها.",
+            "en": "Unconstructed pure cashmere jacket in smoked walnut over warm grey knitwear, worn by the house model in the same setting."
+          }
+        },
+        "blueprint": {
+          "placeholder": true,
+          "shot": {
+            "ar": "رسم تقني مسطح: كتف نابوليتاني طبيعي، ياقة بشق 9 سم، زرّان، وبنطلون فلانيل بثنية سفلية 4.5 سم.",
+            "en": "Technical flat: natural Neapolitan shoulder, 9 cm notch lapel, two buttons, flannel trousers with a 4.5 cm turn-up."
+          }
+        },
+        "macro": {
+          "placeholder": true,
+          "shot": {
+            "ar": "لقطة ماكرو لوبر الكشمير وزر القرن المطفي تحت ضوء جانبي هادئ.",
+            "en": "Macro of the cashmere nap and matte horn button under quiet side light."
+          }
+        }
+      },
+      "atelier": {
+        "fabric": {
+          "ar": "كشمير خالص 100%، 340 جراماً، بلون الجوز المدخن.",
+          "en": "100% cashmere, 340 GSM, smoked walnut."
+        },
+        "construction": {
+          "ar": "بلا هيكل داخلي.",
+          "en": "Unconstructed."
+        },
+        "shoulder": {
+          "ar": "كتف نابوليتاني طبيعي.",
+          "en": "Natural Neapolitan shoulder."
+        },
+        "lapel": {
+          "ar": "ياقة بشق بعرض 9 سم.",
+          "en": "9 cm notch lapel."
+        },
+        "closure": {
+          "ar": "زرّان من القرن المطفي.",
+          "en": "Two matte horn buttons."
+        },
+        "pockets": {
+          "ar": "جيوب خارجية مرقّعة.",
+          "en": "Patch pockets."
+        },
+        "lining": {
+          "ar": "نصف بطانة من بيمبرغ كوبرو بختم النون والإبرة.",
+          "en": "Half-lined in Bemberg cupro with the Nun & Needle seal."
+        },
+        "trousers": {
+          "ar": "فلانيل من الصوف والكشمير، طية أمامية واحدة، وثنية سفلية 4.5 سم.",
+          "en": "Wool-cashmere flannel, single forward pleat, 4.5 cm turn-up."
+        }
+      }
+    }
+  ]
+}

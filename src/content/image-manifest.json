@@ -1,0 +1,29 @@
+{
+  "/assets/pieces/01_midnight_accord/blueprint": {
+    "w": 1200,
+    "h": 896,
+    "widths": [
+      480,
+      768,
+      1200
+    ]
+  },
+  "/assets/pieces/01_midnight_accord/hero": {
+    "w": 896,
+    "h": 1200,
+    "widths": [
+      480,
+      768,
+      896
+    ]
+  },
+  "/assets/pieces/01_midnight_accord/macro": {
+    "w": 1200,
+    "h": 896,
+    "widths": [
+      480,
+      768,
+      1200
+    ]
+  }
+}

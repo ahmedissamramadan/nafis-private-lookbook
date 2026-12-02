@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "title": "NAFIS | Private Lookbook",
+    "description": "A private bespoke menswear house, by appointment only. Numbered editions of five pieces at most."
+  },
+  "skip": "Skip to content",
+  "nav": {
+    "house": "The House",
+    "collection": "The Collection",
+    "ritual": "The Ritual",
+    "concierge": "Private Concierge",
+    "toggleLabel": "ع",
+    "toggleAria": "التبديل إلى العربية",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "hero": {
+    "line": "True presence needs no noise.",
+    "cta": "Request a Private Appointment"
+  },
+  "house": {
+    "eyebrow": "The House",
+    "title": "Three principles that never change",
+    "principles": [
+      {
+        "title": "Quiet Luxury",
+        "body": "No logos on the garment, no colour that performs. Authority lives in the cut, the cloth and the stitch only the initiated notice."
+      },
+      {
+        "title": "Absolute Scarcity",
+        "body": "Five numbered pieces at most per design, and the cloth is never cut again. Each edition carries its collector's name inside the lining."
+      },
+      {
+        "title": "Private Allocation",
+        "body": "Nothing is shown in public. Everything begins with a private appointment at your office or in our closed salon."
+      }
+    ]
+  },
+  "collection": {
+    "eyebrow": "The Collection",
+    "title": "Quiet Gravitas | Winter 2026",
+    "atelierButton": "Atelier Card",
+    "labels": {
+      "fabric": "Fabric",
+      "construction": "Construction",
+      "shoulder": "Shoulder",
+      "lapel": "Lapel",
+      "closure": "Closure",
+      "pockets": "Pockets",
+      "lining": "Lining",
+      "trousers": "Trousers"
+    },
+    "proposed": "Proposed",
+    "gauge": "{remaining} of {cap} remaining for allocation",
+    "shots": {
+      "hero": "Editorial portrait",
+      "blueprint": "Technical flat",
+      "macro": "Craft macro"
+    },
+    "placeholderBadge": "Illustrative placeholder",
+    "inProduction": "In production"
+  },
+  "ritual": {
+    "eyebrow": "The Ritual",
+    "title": "How a piece is allocated",
+    "steps": [
+      {
+        "title": "Private consultation",
+        "body": "A quiet conversation with your private advisor about your presence and occasions."
+      },
+      {
+        "title": "Swatch Box & fitting",
+        "body": "The original cloths reach you, then our master tailor visits to take your measurements."
+      },
+      {
+        "title": "Allocation of your numbered piece",
+        "body": "Your edition number is reserved and the piece is built by hand to your measure alone."
+      },
+      {
+        "title": "Private delivery",
+        "body": "Delivered in person, with your name and edition number inside the lining."
+      }
+    ]
+  },
+  "concierge": {
+    "eyebrow": "Private Concierge",
+    "title": "Private Allocation Concierge",
+    "intro": "Leave your details, and your private advisor will reach out in the manner and at the time you prefer.",
+    "fields": {
+      "name": "Full name",
+      "title": "Title & company",
+      "city": "City",
+      "piece": "Piece of interest",
+      "time": "Preferred contact time",
+      "type": "Request type"
+    },
+    "optional": "Optional",
+    "cities": ["Cairo", "Riyadh", "Dubai", "Another city"],
+    "times": ["Morning", "Afternoon", "Evening"],
+    "types": {
+      "appointment": "Private appointment",
+      "swatch": "Swatch Box"
+    },
+    "pieceAll": "The full collection",
+    "submit": "Send Request to Concierge",
+    "required": "This field is required",
+    "confirmation": "Your private NAFIS advisor will reach out personally.",
+    "preview": "Preview the message"
+  },
+  "footer": {
+    "appointment": "By appointment only",
+    "cities": "Cairo · Riyadh · Dubai"
+  }
+}
