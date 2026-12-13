@@ -8,15 +8,31 @@
     "house": "The House",
     "collection": "The Collection",
     "ritual": "The Ritual",
+    "salons": "Private Salons",
     "concierge": "Private Concierge",
+    "searchAria": "Search editions and fabrics",
+    "dossierAria": "Open Private Dossier",
+    "dossierLabel": "Dossier",
     "toggleLabel": "ع",
     "toggleAria": "التبديل إلى العربية",
     "menu": "Menu",
     "close": "Close"
   },
+  "search": {
+    "eyebrow": "Archive Index",
+    "placeholder": "Search by edition, cloth, lapel, or occasion...",
+    "linesTitle": "Lines",
+    "editionsTitle": "Numbered Editions",
+    "allLines": "All Editions",
+    "empty": "No editions match this specification. Try searching for Biella, velvet, cashmere, or evening.",
+    "openChapter": "View Chapter",
+    "hint": "Press Esc to close"
+  },
   "hero": {
+    "eyebrow": "Winter 2026 · By Appointment Only",
     "line": "True presence needs no noise.",
-    "cta": "Request a Private Appointment"
+    "cta": "Request a Private Appointment",
+    "secondaryCta": "Explore Quiet Gravitas"
   },
   "house": {
     "eyebrow": "The House",
@@ -39,7 +55,14 @@
   "collection": {
     "eyebrow": "The Collection",
     "title": "Quiet Gravitas | Winter 2026",
+    "indexEyebrow": "Edition Index",
+    "filterAll": "All Lines",
+    "inspectChapter": "Inspect Chapter",
     "atelierButton": "Atelier Card",
+    "requestPiece": "Request Allocation",
+    "fitGuide": "Fit & Proportions",
+    "shortlist": "Save to Dossier",
+    "shortlisted": "In Dossier",
     "labels": {
       "fabric": "Fabric",
       "construction": "Construction",
@@ -54,7 +77,7 @@
     "gauge": "{remaining} of {cap} remaining for allocation",
     "shots": {
       "hero": "Editorial portrait",
-      "blueprint": "Technical flat",
+      "blueprint": "Technical plate",
       "macro": "Craft macro"
     },
     "placeholderBadge": "Illustrative placeholder",
@@ -64,6 +87,41 @@
     "zoomOut": "Zoom out",
     "next": "Next",
     "prev": "Previous"
+  },
+  "dossier": {
+    "eyebrow": "Collector Selection",
+    "title": "Private Dossier",
+    "emptyTitle": "Your dossier is empty",
+    "emptyBody": "Select any numbered edition from Quiet Gravitas to prepare a private viewing or swatch box request.",
+    "browseCollection": "Explore the Collection",
+    "remove": "Remove",
+    "noteLabel": "Tailoring & Occasion Notes",
+    "notePlaceholder": "Preferred silhouette, upcoming occasion date, or visiting tailor preference...",
+    "proceed": "Proceed to Private Concierge",
+    "clear": "Clear selection"
+  },
+  "fitGuide": {
+    "eyebrow": "Bespoke Architecture",
+    "title": "Fit & Proportion Guide",
+    "intro": "Every NAFIS piece is drafted from an individual paper pattern cut to your posture and balance. The European reference chart below serves solely as an initial proportion benchmark prior to your private fitting.",
+    "tableTitle": "Reference Proportions (cm)",
+    "columns": {
+      "size": "EU Ref",
+      "chest": "Chest",
+      "shoulder": "Shoulder",
+      "length": "Back Length",
+      "sleeve": "Sleeve"
+    },
+    "bespokeTitle": "Master Tailor Fitting Protocol",
+    "bespokeNote": "Over 28 anatomical measurements are recorded during your first session, including shoulder slope, chest drape, and natural stance.",
+    "measurements": [
+      "Shoulder slope & natural collar hug",
+      "Chest balance & floating canvas roll",
+      "Waist suppression & trouser rise",
+      "Sleeve pitch calibrated to wrist break",
+      "Basted first fitting before final hand-finishing"
+    ],
+    "cta": "Schedule a Private Measurement"
   },
   "ritual": {
     "eyebrow": "The Ritual",
@@ -87,18 +145,51 @@
       }
     ]
   },
+  "salons": {
+    "eyebrow": "By Appointment Only",
+    "title": "Private Salons & Visiting Tailor",
+    "intro": "Closed sanctuaries designed for unhurried fittings. Where travel or schedule prefers discretion, our master tailor attends your office or private residence.",
+    "requestCity": "Request in {city}",
+    "locations": [
+      {
+        "city": "Cairo",
+        "district": "Zamalek & New Cairo",
+        "mode": "Closed Salon & Private Residence Visits",
+        "hours": "Daily by private confirmation, 11:00 to 22:00",
+        "cityIdx": 0
+      },
+      {
+        "city": "Riyadh",
+        "district": "Olaya & Diplomatic Quarter",
+        "mode": "Private Suite Appointments & Office Fittings",
+        "hours": "Scheduled trunk sessions & private advisor visits",
+        "cityIdx": 1
+      },
+      {
+        "city": "Dubai",
+        "district": "DIFC & Jumeirah",
+        "mode": "Private Salon & Executive Office Visits",
+        "hours": "By prior allocation request, 7 days a week",
+        "cityIdx": 2
+      }
+    ]
+  },
   "concierge": {
     "eyebrow": "Private Concierge",
     "title": "Private Allocation Concierge",
     "intro": "Leave your details, and your private advisor will reach out in the manner and at the time you prefer.",
     "fields": {
       "name": "Full name",
+      "contact": "Direct phone, WhatsApp, or email",
       "title": "Title & company",
       "city": "City",
       "piece": "Piece of interest",
       "time": "Preferred contact time",
-      "type": "Request type"
+      "type": "Request type",
+      "note": "Tailoring or occasion notes"
     },
+    "contactPlaceholder": "+20 / +966 / +971 or private email",
+    "notePlaceholder": "Optional: preferred date, fitting location, or specific fabric inquiry",
     "optional": "Optional",
     "cities": ["Cairo", "Riyadh", "Dubai", "Another city"],
     "times": ["Morning", "Afternoon", "Evening"],
@@ -107,13 +198,24 @@
       "swatch": "Swatch Box"
     },
     "pieceAll": "The full collection",
+    "pieceDossier": "My Private Dossier ({count} editions)",
     "submit": "Send Request to Concierge",
     "required": "This field is required",
     "confirmation": "Your private NAFIS advisor will reach out personally.",
-    "preview": "Preview the message"
+    "preview": "Preview the message",
+    "copyMessage": "Copy message",
+    "copied": "Copied",
+    "newRequest": "Prepare another request"
   },
   "footer": {
     "appointment": "By appointment only",
-    "cities": "Cairo · Riyadh · Dubai"
+    "cities": "Cairo · Riyadh · Dubai",
+    "etiquette": "Closed archive. Editions are allocated strictly by private consultation.",
+    "columns": {
+      "house": "The House",
+      "editions": "Winter 2026",
+      "salons": "Salons"
+    },
+    "copyright": "© 2026 House of NAFIS. All rights reserved."
   }
 }

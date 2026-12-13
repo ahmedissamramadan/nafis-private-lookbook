@@ -8,6 +8,7 @@ export interface LightboxItem {
   alt: string;
   caption: string;
   pieceName: string;
+  isBlueprint?: boolean;
 }
 
 interface LightboxProps {
@@ -56,11 +57,11 @@ export function Lightbox({ items, index, onChangeIndex, onClose }: LightboxProps
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: reduced ? 0.15 : 0.35 }}
-          className="fixed inset-0 z-50 bg-obsidian/95 flex flex-col justify-between p-6 md:p-10"
+          className="fixed inset-0 z-50 bg-obsidian flex flex-col justify-between p-6 md:p-10"
         >
-          <div className="flex items-center justify-between border-b border-plaster/20 pb-4">
+          <div className="flex items-center justify-between border-b border-plaster/20 pb-4 shrink-0">
             <div className="flex items-baseline gap-4">
-              <span className="num text-gold text-sm">
+              <span dir="ltr" className="num text-gold text-sm">
                 0{index + 1} / 0{items.length}
               </span>
               <span className="f-display text-lg text-ivory">{active.pieceName}</span>
@@ -87,18 +88,32 @@ export function Lightbox({ items, index, onChangeIndex, onClose }: LightboxProps
 
           <div
             onClick={() => setZoomed((z) => !z)}
-            className="relative flex-1 flex items-center justify-center overflow-auto my-6 cursor-zoom-in"
+            className={`relative flex-1 overflow-auto my-6 flex ${
+              zoomed ? 'items-start justify-center cursor-zoom-out' : 'items-center justify-center cursor-zoom-in'
+            }`}
           >
-            <img
-              src={active.src}
-              alt={active.alt}
-              className={`transition-transform duration-500 object-contain ${
-                zoomed ? 'scale-150 cursor-zoom-out max-h-none' : 'max-h-[75vh] max-w-full'
-              }`}
-            />
+            <div
+              className={
+                active.isBlueprint
+                  ? 'bg-navy border border-plaster/20 p-6 md:p-10 flex items-center justify-center'
+                  : 'flex items-center justify-center'
+              }
+            >
+              <img
+                src={active.src}
+                alt={active.alt}
+                className={`transition-all duration-500 object-contain ${
+                  active.isBlueprint ? 'invert contrast-[0.9] brightness-[0.88] mix-blend-lighten' : ''
+                } ${
+                  zoomed
+                    ? 'w-[145vw] md:w-[1100px] max-w-none h-auto'
+                    : 'max-h-[72vh] max-w-full'
+                }`}
+              />
+            </div>
           </div>
 
-          <div className="flex items-center justify-between border-t border-plaster/20 pt-4">
+          <div className="flex items-center justify-between border-t border-plaster/20 pt-4 shrink-0">
             <span className="eyebrow text-plaster sm:hidden">{active.caption}</span>
             <div className="flex items-center gap-4 ms-auto">
               <button

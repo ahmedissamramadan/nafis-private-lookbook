@@ -25,7 +25,7 @@ export function EditionGauge({ cap, allocated }: EditionGaugeProps) {
     >
       <div className="flex items-baseline justify-between gap-4 mb-3">
         <span className="f-body text-ivory">{label}</span>
-        <span className="num text-gold text-base">
+        <span dir="ltr" className="num text-gold text-base">
           {pad(remaining)} / {pad(cap)}
         </span>
       </div>

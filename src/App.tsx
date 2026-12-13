@@ -1,12 +1,17 @@
+import { DossierProvider } from './context/DossierContext';
 import { useLang } from './i18n/LanguageProvider';
 import { Preloader } from './components/Preloader';
 import { SmoothScroll } from './components/SmoothScroll';
 import { ChapterRail } from './components/ChapterRail';
 import { Nav } from './components/Nav';
+import { SearchOverlay } from './components/SearchOverlay';
+import { DossierDrawer } from './components/DossierDrawer';
+import { FitGuideModal } from './components/FitGuideModal';
 import { Hero } from './components/Hero';
 import { House } from './components/House';
 import { Collection } from './components/Collection';
 import { Ritual } from './components/Ritual';
+import { Salons } from './components/Salons';
 import { Concierge } from './components/Concierge';
 import { Footer } from './components/Footer';
 
@@ -14,7 +19,7 @@ export function App() {
   const { t } = useLang();
 
   return (
-    <>
+    <DossierProvider>
       <Preloader />
       <SmoothScroll />
       <a
@@ -24,16 +29,20 @@ export function App() {
         {t.skip}
       </a>
       <Nav />
+      <SearchOverlay />
+      <DossierDrawer />
+      <FitGuideModal />
       <ChapterRail />
       <Hero />
       <main id="main">
         <House />
         <Collection />
         <Ritual />
+        <Salons />
         <Concierge />
       </main>
       <Footer />
-    </>
+    </DossierProvider>
   );
 }
 

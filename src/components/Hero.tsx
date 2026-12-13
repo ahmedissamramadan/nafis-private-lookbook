@@ -13,7 +13,7 @@ export function Hero() {
 
   if (collection.heroFilm) {
     return (
-      <header id="top" className="relative min-h-svh flex items-center justify-center">
+      <header id="top" className="relative min-h-svh flex items-center justify-center pt-[72px]">
         <video
           className="absolute inset-0 h-full w-full object-cover"
           src={collection.heroFilm}
@@ -23,22 +23,31 @@ export function Hero() {
           playsInline
           autoPlay={!reduced}
         />
-        <div className="absolute inset-0 bg-obsidian/40" aria-hidden="true" />
+        <div className="absolute inset-0 bg-obsidian/45" aria-hidden="true" />
         <div className="relative z-10 container-x text-center flex flex-col items-center">
           <Reveal>
-            <img src="assets/brand/nun-needle-gold.svg" alt={t.meta.title} className="h-16 w-auto mb-8 mx-auto" />
+            <img src="assets/brand/nun-needle-gold.svg" alt={t.meta.title} className="h-16 w-auto mb-6 mx-auto" />
+            <p className="eyebrow text-plaster mb-6">{t.hero.eyebrow}</p>
           </Reveal>
           <Reveal delay={0.12}>
             <h1 className="f-display display-l text-ivory max-w-[16ch] mb-10">{t.hero.line}</h1>
           </Reveal>
           <Reveal delay={0.24}>
-            <a
-              href="#concierge"
-              className="inline-flex items-center gap-4 border border-ivory/40 px-9 py-4 f-body text-ivory hover:border-ivory hover:bg-navy transition-colors duration-300"
-            >
-              <span>{t.hero.cta}</span>
-              <ArrowIcon className="w-4 h-4" />
-            </a>
+            <div className="flex flex-wrap items-center justify-center gap-6">
+              <a
+                href="#concierge"
+                className="inline-flex items-center gap-4 border border-ivory/40 px-9 py-[18px] f-body text-ivory hover:border-ivory hover:bg-navy transition-colors duration-300"
+              >
+                <span>{t.hero.cta}</span>
+                <ArrowIcon className="w-4 h-4" />
+              </a>
+              <a
+                href="#collection"
+                className="eyebrow text-plaster hover:text-ivory transition-colors duration-300 py-2"
+              >
+                {t.hero.secondaryCta}
+              </a>
+            </div>
           </Reveal>
         </div>
       </header>
@@ -46,42 +55,52 @@ export function Hero() {
   }
 
   return (
-    <header id="top" className="relative min-h-svh lg:grid lg:grid-cols-12">
-      {/* Text column first in DOM so image sits at inline-end on lg+ */}
-      <div className="relative z-10 lg:col-span-5 flex flex-col justify-end lg:justify-center min-h-svh pt-24 pb-12 lg:py-0 px-6 md:px-12 lg:ps-[clamp(24px,6vw,120px)] lg:pe-12">
-        <div className="bg-obsidian/45 p-6 lg:bg-transparent lg:p-0">
+    <header id="top" className="relative min-h-svh pt-[72px] lg:pt-0 flex flex-col-reverse lg:grid lg:grid-cols-12">
+      {/* Text column first in DOM on desktop, below portrait on mobile so head is never cropped */}
+      <div className="relative z-10 lg:col-span-5 flex flex-col justify-center bg-obsidian lg:min-h-svh py-12 lg:py-0 px-6 md:px-12 lg:ps-[clamp(24px,6vw,120px)] lg:pe-12 border-t border-plaster/20 lg:border-t-0">
+        <div>
           <Reveal>
             <img
               src="assets/brand/nun-needle-gold.svg"
               alt={t.meta.title}
-              className="h-14 lg:h-16 w-auto mb-8"
+              className="h-12 lg:h-16 w-auto mb-6 lg:mb-8"
             />
+            <p className="eyebrow text-plaster mb-5">{t.hero.eyebrow}</p>
           </Reveal>
           <Reveal delay={0.12}>
-            <h1 className="f-display display-l text-ivory max-w-[14ch] mb-10">
+            <h1 className="f-display display-l text-ivory max-w-[14ch] mb-8 lg:mb-10">
               {t.hero.line}
             </h1>
           </Reveal>
           <Reveal delay={0.24}>
-            <a
-              href="#concierge"
-              className="inline-flex items-center gap-4 border border-ivory/40 px-9 py-[18px] f-body text-ivory hover:border-ivory hover:bg-navy transition-colors duration-300"
-            >
-              <span>{t.hero.cta}</span>
-              <ArrowIcon className="w-4 h-4" />
-            </a>
+            <div className="flex flex-col items-start gap-5">
+              <a
+                href="#concierge"
+                className="inline-flex items-center justify-center gap-4 border border-ivory/40 px-8 py-[18px] f-body text-ivory whitespace-nowrap hover:border-ivory hover:bg-navy transition-colors duration-300"
+              >
+                <span>{t.hero.cta}</span>
+                <ArrowIcon className="w-4 h-4 shrink-0" />
+              </a>
+              <a
+                href="#collection"
+                className="inline-flex items-center gap-2 eyebrow text-plaster hover:text-ivory transition-colors duration-300 py-1 whitespace-nowrap"
+              >
+                <span>{t.hero.secondaryCta}</span>
+                <ArrowIcon className="w-3.5 h-3.5 shrink-0" />
+              </a>
+            </div>
           </Reveal>
         </div>
       </div>
 
-      {/* Image column: full-bleed on mobile behind text, 7 cols inline-end on lg+ */}
-      <div className="absolute inset-0 lg:static lg:col-span-7 lg:min-h-svh overflow-hidden">
+      {/* Image column: framed cleanly below navbar on mobile, 7 cols inline-end on lg+ */}
+      <div className="relative w-full aspect-[4/5] sm:aspect-[4/3] lg:aspect-auto lg:col-span-7 lg:min-h-svh overflow-hidden">
         <div className="h-full w-full hero-scale">
           <ResponsiveImage
             base={heroImg.src!}
             alt={L(heroImg.alt!)}
             sizes="(min-width: 1024px) 58vw, 100vw"
-            focal={heroImg.focal}
+            focal="50% 12%"
             priority
           />
         </div>
