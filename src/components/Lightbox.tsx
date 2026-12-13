@@ -95,7 +95,7 @@ export function Lightbox({ items, index, onChangeIndex, onClose }: LightboxProps
             <div
               className={
                 active.isBlueprint
-                  ? 'bg-navy border border-plaster/20 p-6 md:p-10 flex items-center justify-center'
+                  ? 'bg-obsidian border border-plaster/20 p-4 md:p-8 flex items-center justify-center'
                   : 'flex items-center justify-center'
               }
             >
@@ -103,7 +103,7 @@ export function Lightbox({ items, index, onChangeIndex, onClose }: LightboxProps
                 src={active.src}
                 alt={active.alt}
                 className={`transition-all duration-500 object-contain ${
-                  active.isBlueprint ? 'invert contrast-[0.9] brightness-[0.88] mix-blend-lighten' : ''
+                  active.isBlueprint ? 'invert hue-rotate-180 brightness-[0.95] contrast-[1.2] mix-blend-screen' : ''
                 } ${
                   zoomed
                     ? 'w-[145vw] md:w-[1100px] max-w-none h-auto'

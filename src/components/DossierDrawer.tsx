@@ -6,8 +6,16 @@ import { useLang } from '../i18n/LanguageProvider';
 import { ResponsiveImage } from './ResponsiveImage';
 import { ArrowIcon, CloseIcon } from './icons';
 
+function escapeHtml(str: string): string {
+  return str
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
 export function DossierDrawer() {
-  const { dir, t, L } = useLang();
+  const { lang, dir, t, L } = useLang();
   const {
     selectedIds,
     removePiece,
@@ -16,6 +24,8 @@ export function DossierDrawer() {
     setDossierOpen,
     note,
     setNote,
+    monogram,
+    setMonogram,
     requestAllocation,
   } = useDossier();
   const reduced = useReducedMotion();
@@ -42,6 +52,87 @@ export function DossierDrawer() {
 
   const selectedPieces = collection.pieces.filter((p) => selectedIds.includes(p.id));
   const slideX = dir === 'rtl' ? '-100%' : '100%';
+
+  const handleExportPdf = () => {
+    if (selectedPieces.length === 0) return;
+    const win = window.open('', '_blank', 'width=920,height=1080');
+    if (!win) return;
+
+    const piecesHtml = selectedPieces
+      .map((p) => {
+        const remaining = Math.max(0, p.editionCap - p.allocated);
+        return `
+          <section class="piece">
+            <div class="piece-head">
+              <div>
+                <div class="eyebrow">${escapeHtml(L(p.line))}</div>
+                <h2>${escapeHtml(p.number)} ${escapeHtml(L(p.name))}</h2>
+              </div>
+              <div class="num" dir="ltr">0${remaining} / 0${p.editionCap}</div>
+            </div>
+            <p class="intro">${escapeHtml(L(p.intro))}</p>
+            <dl>
+              <div><dt>${escapeHtml(t.collection.labels.fabric)}</dt><dd>${escapeHtml(L(p.atelier.fabric))}</dd></div>
+              <div><dt>${escapeHtml(t.collection.labels.construction)}</dt><dd>${escapeHtml(L(p.atelier.construction))}</dd></div>
+              <div><dt>${escapeHtml(t.collection.labels.lapel)}</dt><dd>${escapeHtml(L(p.atelier.lapel))}</dd></div>
+              <div><dt>${escapeHtml(t.collection.labels.lining)}</dt><dd>${escapeHtml(L(p.atelier.lining))}</dd></div>
+            </dl>
+          </section>`;
+      })
+      .join('');
+
+    const html = `<!DOCTYPE html>
+<html lang="${lang}" dir="${dir}">
+<head>
+  <meta charset="UTF-8" />
+  <title>${escapeHtml(t.meta.title)} - ${escapeHtml(t.dossier.title)}</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 48px; font-family: Georgia, "Times New Roman", serif; color: #111; background: #fff; line-height: 1.6; }
+    header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1px solid #C7A340; padding-bottom: 20px; margin-bottom: 32px; }
+    h1 { margin: 4px 0 0; font-size: 28px; font-weight: 400; }
+    h2 { margin: 4px 0 0; font-size: 20px; font-weight: 400; }
+    .eyebrow { font-family: system-ui, sans-serif; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: #6B655D; }
+    .num { color: #9A7B26; font-size: 16px; }
+    .piece { border-bottom: 1px solid #E5E0D8; padding: 20px 0; page-break-inside: avoid; }
+    .piece-head { display: flex; justify-content: space-between; align-items: baseline; }
+    .intro { color: #3A322C; margin: 10px 0 16px; }
+    dl { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; margin: 0; }
+    dt { font-family: system-ui, sans-serif; font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: #6B655D; margin-bottom: 2px; }
+    dd { margin: 0; font-size: 13px; }
+    .meta-box { margin-top: 28px; border: 1px solid #C7A340; padding: 20px; background: #FAF8F4; }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #E5E0D8; display: flex; justify-content: space-between; font-size: 11px; color: #6B655D; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="eyebrow">${escapeHtml(t.dossier.editionLabel)}</div>
+      <h1>${escapeHtml(t.dossier.title)}</h1>
+    </div>
+    <div class="eyebrow">${escapeHtml(t.footer.cities)}</div>
+  </header>
+  ${piecesHtml}
+  ${
+    monogram.trim() || note.trim()
+      ? `<div class="meta-box">
+          ${monogram.trim() ? `<p><strong>${escapeHtml(t.dossier.monogramLabel)}:</strong> ${escapeHtml(monogram.trim())}</p>` : ''}
+          ${note.trim() ? `<p><strong>${escapeHtml(t.dossier.noteLabel)}:</strong> ${escapeHtml(note.trim())}</p>` : ''}
+        </div>`
+      : ''
+  }
+  <footer>
+    <span>${escapeHtml(t.footer.appointment)}</span>
+    <span>${escapeHtml(t.footer.copyright)}</span>
+  </footer>
+  <script>window.onload = function() { window.print(); };</script>
+</body>
+</html>`;
+
+    win.document.open();
+    win.document.write(html);
+    win.document.close();
+  };
 
   return (
     <AnimatePresence>
@@ -144,7 +235,41 @@ export function DossierDrawer() {
                     })}
                   </ul>
 
-                  <div className="pt-2">
+                  {/* Live Bemberg Lining Inscription Preview */}
+                  <div className="border-b border-plaster/20 pb-6">
+                    <label htmlFor="dossier-monogram" className="eyebrow text-plaster block mb-3">
+                      {t.dossier.monogramLabel}
+                    </label>
+                    <input
+                      id="dossier-monogram"
+                      type="text"
+                      maxLength={32}
+                      value={monogram}
+                      onChange={(e) => setMonogram(e.target.value)}
+                      placeholder={t.dossier.monogramPlaceholder}
+                      className="w-full bg-obsidian border border-plaster/30 focus:border-gold outline-none px-4 py-3 f-body text-ivory placeholder:text-plaster/60 mb-4"
+                    />
+
+                    <div className="bg-obsidian border border-plaster/25 p-5">
+                      <p className="eyebrow text-plaster mb-3 text-center">
+                        {t.dossier.monogramPreview}
+                      </p>
+                      <div className="border border-gold/50 px-5 py-5 text-center flex flex-col items-center gap-2.5">
+                        <img
+                          src="assets/brand/nun-needle-gold.svg"
+                          alt=""
+                          aria-hidden="true"
+                          className="h-6 w-auto"
+                        />
+                        <span className="eyebrow text-plaster">{t.dossier.editionLabel}</span>
+                        <span className="f-display text-xl text-gold tracking-wide">
+                          {monogram.trim() || t.dossier.monogramDefault}
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div>
                     <label htmlFor="dossier-note" className="eyebrow text-plaster block mb-3">
                       {t.dossier.noteLabel}
                     </label>
@@ -171,13 +296,22 @@ export function DossierDrawer() {
                   <span>{t.dossier.proceed}</span>
                   <ArrowIcon className="w-4 h-4" />
                 </button>
-                <button
-                  type="button"
-                  onClick={clearDossier}
-                  className="self-center eyebrow text-plaster hover:text-ivory transition-colors py-1 cursor-pointer"
-                >
-                  {t.dossier.clear}
-                </button>
+                <div className="flex items-center justify-between gap-4 pt-1">
+                  <button
+                    type="button"
+                    onClick={handleExportPdf}
+                    className="eyebrow text-gold hover:text-ivory transition-colors py-1 cursor-pointer"
+                  >
+                    {t.dossier.exportPdf}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={clearDossier}
+                    className="eyebrow text-plaster hover:text-ivory transition-colors py-1 cursor-pointer"
+                  >
+                    {t.dossier.clear}
+                  </button>
+                </div>
               </div>
             )}
           </m.div>

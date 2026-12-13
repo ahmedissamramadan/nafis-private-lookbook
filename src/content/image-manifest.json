@@ -79,5 +79,50 @@
       768,
       1200
     ]
+  },
+  "/assets/editorial/atelier-craft": {
+    "w": 1344,
+    "h": 756,
+    "widths": [
+      480,
+      768,
+      1200
+    ]
+  },
+  "/assets/editorial/salon-cairo": {
+    "w": 1152,
+    "h": 864,
+    "widths": [
+      480,
+      768,
+      1152
+    ]
+  },
+  "/assets/editorial/salon-dubai": {
+    "w": 1152,
+    "h": 864,
+    "widths": [
+      480,
+      768,
+      1152
+    ]
+  },
+  "/assets/editorial/salon-riyadh": {
+    "w": 1152,
+    "h": 864,
+    "widths": [
+      480,
+      768,
+      1152
+    ]
+  },
+  "/assets/editorial/swatch-box": {
+    "w": 1152,
+    "h": 864,
+    "widths": [
+      480,
+      768,
+      1152
+    ]
   }
 }

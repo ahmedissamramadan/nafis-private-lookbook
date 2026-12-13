@@ -92,17 +92,17 @@ export function Collection() {
         onClick={() => openLightbox(piece, slotKey)}
         aria-label={`${L(piece.name)} - ${shotTitle} (${t.collection.inspect})`}
         className={`group relative block w-full overflow-hidden text-start cursor-zoom-in ${aspectClass} ${
-          isBlueprint ? 'bg-navy border border-plaster/20 p-4 md:p-6' : ''
+          isBlueprint ? 'bg-obsidian border border-plaster/20 p-3 md:p-5 flex items-center justify-center' : ''
         }`}
       >
         <ResponsiveImage
           base={slot.src!}
           alt={L(slot.alt!)}
           sizes={sizes}
-          focal={slot.focal}
+          focal={slotKey === 'hero' ? '50% 8%' : slot.focal}
           className={
             isBlueprint
-              ? 'object-contain invert contrast-[0.9] brightness-[0.88] mix-blend-lighten transition-transform duration-700 ease-out group-hover:scale-[1.03]'
+              ? '!object-contain invert hue-rotate-180 brightness-[0.95] contrast-[1.2] mix-blend-screen transition-transform duration-700 ease-out group-hover:scale-[1.03]'
               : 'transition-transform duration-700 ease-out group-hover:scale-[1.02]'
           }
         />
@@ -174,8 +174,8 @@ export function Collection() {
           </div>
         </Reveal>
 
-        {/* Edition Index Overview with Secondary Macro Hover Swap */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        {/* Edition Index Overview: Horizontal swipe strip on mobile, 3-column grid on md+ */}
+        <div className="flex md:grid md:grid-cols-3 gap-5 md:gap-8 overflow-x-auto md:overflow-visible snap-x snap-mandatory pb-4 md:pb-0 -mx-6 px-6 md:mx-0 md:px-0">
           {collection.pieces.map((piece) => {
             const remaining = Math.max(0, piece.editionCap - piece.allocated);
             const saved = hasPiece(piece.id);
@@ -183,7 +183,7 @@ export function Collection() {
             return (
               <div
                 key={piece.id}
-                className={`group border border-plaster/20 bg-navy flex flex-col transition-opacity duration-300 ${
+                className={`group min-w-[80vw] sm:min-w-[58vw] md:min-w-0 snap-center border border-plaster/20 bg-navy flex flex-col transition-opacity duration-300 ${
                   isDimmed ? 'opacity-45 hover:opacity-100' : 'opacity-100'
                 }`}
               >
@@ -191,8 +191,8 @@ export function Collection() {
                   <ResponsiveImage
                     base={piece.images.hero.src}
                     alt={L(piece.images.hero.alt)}
-                    sizes="(min-width: 768px) 30vw, 100vw"
-                    focal={piece.images.hero.focal}
+                    sizes="(min-width: 768px) 30vw, 80vw"
+                    focal="50% 8%"
                     className="transition-opacity duration-700 ease-out group-hover:opacity-0"
                   />
                   <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-700 ease-out">

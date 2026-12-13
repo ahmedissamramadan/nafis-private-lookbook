@@ -7,6 +7,8 @@ export interface ConciergeSubmission {
   city: string;
   piece: string;
   time: string;
+  date: string;
+  monogram: string;
   typeLabel: string;
   note: string;
 }
@@ -26,6 +28,8 @@ export function buildMessage(lang: Lang, data: ConciergeSubmission): string {
       `المدينة: ${data.city}`,
       `القطعة محل الاهتمام: ${data.piece}`,
       `الوقت المفضل للتواصل: ${data.time}`,
+      ...(data.date ? [`التاريخ المفضل للموعد: ${data.date}`] : []),
+      ...(data.monogram ? [`النقش داخل البطانة: ${data.monogram}`] : []),
       ...(data.note ? [`ملاحظات إضافية: ${data.note}`] : []),
       'مع خالص التقدير.',
     ];
@@ -41,6 +45,8 @@ export function buildMessage(lang: Lang, data: ConciergeSubmission): string {
     `City: ${data.city}`,
     `Piece of interest: ${data.piece}`,
     `Preferred contact time: ${data.time}`,
+    ...(data.date ? [`Preferred date: ${data.date}`] : []),
+    ...(data.monogram ? [`Lining inscription: ${data.monogram}`] : []),
     ...(data.note ? [`Notes: ${data.note}`] : []),
     'With kind regards.',
   ];

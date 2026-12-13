@@ -101,7 +101,7 @@ function HairlineSelect({ id, label, value, options, onChange }: HairlineSelectP
 
 export function Concierge() {
   const { lang, dir, t, L } = useLang();
-  const { selectedIds, note, setNote, prefill } = useDossier();
+  const { selectedIds, note, setNote, monogram, setMonogram, prefill } = useDossier();
 
   const [name, setName] = useState('');
   const [contact, setContact] = useState('');
@@ -109,6 +109,7 @@ export function Concierge() {
   const [cityIdx, setCityIdx] = useState(0);
   const [pieceKey, setPieceKey] = useState<string>(collection.pieces[0].id);
   const [timeIdx, setTimeIdx] = useState(2);
+  const [date, setDate] = useState('');
   const [reqType, setReqType] = useState<'appointment' | 'swatch'>('appointment');
   const [nameError, setNameError] = useState(false);
   const [contactError, setContactError] = useState(false);
@@ -124,6 +125,9 @@ export function Concierge() {
     }
     if (typeof prefill.cityIdx === 'number') {
       setCityIdx(prefill.cityIdx);
+    }
+    if (prefill.reqType) {
+      setReqType(prefill.reqType);
     }
     setSubmittedMsg(null);
   }, [prefill, selectedIds.length]);
@@ -183,6 +187,8 @@ export function Concierge() {
       city: t.concierge.cities[cityIdx] ?? t.concierge.cities[0],
       piece: resolvePieceLabel(),
       time: t.concierge.times[timeIdx] ?? t.concierge.times[0],
+      date: date.trim(),
+      monogram: monogram.trim(),
       typeLabel: t.concierge.types[reqType],
       note: note.trim(),
     };
@@ -341,6 +347,36 @@ export function Concierge() {
               options={timeOptions}
               onChange={(val) => setTimeIdx(Number(val))}
             />
+
+            <div>
+              <label htmlFor="c-date" className="eyebrow text-plaster block mb-2">
+                {t.concierge.fields.date}{' '}
+                <span className="text-plaster/60">({t.concierge.optional})</span>
+              </label>
+              <input
+                id="c-date"
+                type="date"
+                value={date}
+                onChange={(e) => setDate(e.target.value)}
+                className="w-full bg-transparent border-0 border-b border-plaster/40 focus:border-gold outline-none py-3 f-body text-ivory [color-scheme:dark]"
+              />
+            </div>
+
+            <div>
+              <label htmlFor="c-monogram" className="eyebrow text-plaster block mb-2">
+                {t.concierge.fields.monogram}{' '}
+                <span className="text-plaster/60">({t.concierge.optional})</span>
+              </label>
+              <input
+                id="c-monogram"
+                type="text"
+                maxLength={32}
+                value={monogram}
+                onChange={(e) => setMonogram(e.target.value)}
+                placeholder={t.concierge.monogramPlaceholder}
+                className="w-full bg-transparent border-0 border-b border-plaster/40 focus:border-gold outline-none py-3 f-body text-ivory placeholder:text-plaster/50"
+              />
+            </div>
 
             <div className="md:col-span-2">
               <span id="c-type-label" className="eyebrow text-plaster block mb-3">

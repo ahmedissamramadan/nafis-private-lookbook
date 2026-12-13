@@ -37,6 +37,14 @@
   "house": {
     "eyebrow": "The House",
     "title": "Three principles that never change",
+    "craftCaption": "Hand-sewn Milanese buttonholes & floating horsehair canvas",
+    "craftAlt": "Master tailor's hands pick-stitching a midnight navy wool peak lapel on a smoked walnut workbench",
+    "metrics": [
+      { "value": "60+", "label": "Hand Hours per Garment" },
+      { "value": "05", "label": "Max Pieces per Edition" },
+      { "value": "28+", "label": "Anatomical Measurements" },
+      { "value": "4-6", "label": "Weeks Bespoke Execution" }
+    ],
     "principles": [
       {
         "title": "Quiet Luxury",
@@ -95,10 +103,28 @@
     "emptyBody": "Select any numbered edition from Quiet Gravitas to prepare a private viewing or swatch box request.",
     "browseCollection": "Explore the Collection",
     "remove": "Remove",
+    "monogramLabel": "Lining Inscription (Optional)",
+    "monogramPlaceholder": "Your name or initials inside the Bemberg lining",
+    "monogramPreview": "Live Lining Label Preview",
+    "monogramDefault": "COLLECTOR NAME",
+    "editionLabel": "WINTER 2026 · PRIVATE EDITION",
     "noteLabel": "Tailoring & Occasion Notes",
     "notePlaceholder": "Preferred silhouette, upcoming occasion date, or visiting tailor preference...",
     "proceed": "Proceed to Private Concierge",
+    "exportPdf": "Export Dossier PDF",
     "clear": "Clear selection"
+  },
+  "swatchBox": {
+    "eyebrow": "Tactile Provenance",
+    "title": "The Private Swatch Box",
+    "body": "True cloth cannot be judged through glass alone. Before a single measurement is taken, our courier delivers a smoked-walnut presentation box containing the original Italian cloths, matte horn buttons, and Bemberg lining swatches directly to your office or residence.",
+    "items": [
+      "Original Biella Super 160s, Como silk velvet & Mongolian cashmere cuttings",
+      "Matte natural horn and silk-covered button samples",
+      "Personal Bemberg cupro lining swatches with Nun & Needle seal"
+    ],
+    "cta": "Request the Swatch Box",
+    "imageAlt": "Open smoked walnut presentation box with midnight navy wool, obsidian silk velvet, and smoked walnut cashmere swatches alongside horn buttons and tailor's chalk"
   },
   "fitGuide": {
     "eyebrow": "Bespoke Architecture",
@@ -185,9 +211,12 @@
       "city": "City",
       "piece": "Piece of interest",
       "time": "Preferred contact time",
+      "date": "Preferred appointment date",
+      "monogram": "Lining inscription",
       "type": "Request type",
       "note": "Tailoring or occasion notes"
     },
+    "monogramPlaceholder": "Optional: name or initials for the lining",
     "contactPlaceholder": "+20 / +966 / +971 or private email",
     "notePlaceholder": "Optional: preferred date, fitting location, or specific fabric inquiry",
     "optional": "Optional",

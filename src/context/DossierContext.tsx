@@ -3,6 +3,7 @@ import { createContext, useCallback, useContext, useEffect, useState, type React
 interface AllocationPrefill {
   pieceId?: string;
   cityIdx?: number;
+  reqType?: 'appointment' | 'swatch';
   timestamp: number;
 }
 
@@ -21,11 +22,18 @@ interface DossierContextValue {
   setFitGuideOpen: (open: boolean) => void;
   note: string;
   setNote: (val: string) => void;
+  monogram: string;
+  setMonogram: (val: string) => void;
   prefill: AllocationPrefill | null;
-  requestAllocation: (opts?: { pieceId?: string; cityIdx?: number }) => void;
+  requestAllocation: (opts?: {
+    pieceId?: string;
+    cityIdx?: number;
+    reqType?: 'appointment' | 'swatch';
+  }) => void;
 }
 
 const STORAGE_KEY = 'nafis.dossier.v1';
+const MONOGRAM_KEY = 'nafis.monogram.v1';
 
 const DossierContext = createContext<DossierContextValue | null>(null);
 
@@ -41,12 +49,22 @@ function loadInitialIds(): string[] {
   }
 }
 
+function loadInitialMonogram(): string {
+  if (typeof window === 'undefined') return '';
+  try {
+    return window.localStorage.getItem(MONOGRAM_KEY) || '';
+  } catch {
+    return '';
+  }
+}
+
 export function DossierProvider({ children }: { children: ReactNode }) {
   const [selectedIds, setSelectedIds] = useState<string[]>(loadInitialIds);
   const [dossierOpen, setDossierOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [fitGuideOpen, setFitGuideOpen] = useState(false);
   const [note, setNote] = useState('');
+  const [monogram, setMonogram] = useState(loadInitialMonogram);
   const [prefill, setPrefill] = useState<AllocationPrefill | null>(null);
 
   useEffect(() => {
@@ -56,6 +74,14 @@ export function DossierProvider({ children }: { children: ReactNode }) {
       // ignore storage errors
     }
   }, [selectedIds]);
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(MONOGRAM_KEY, monogram);
+    } catch {
+      // ignore storage errors
+    }
+  }, [monogram]);
 
   const togglePiece = useCallback((id: string) => {
     setSelectedIds((prev) =>
@@ -75,23 +101,27 @@ export function DossierProvider({ children }: { children: ReactNode }) {
 
   const clearDossier = useCallback(() => setSelectedIds([]), []);
 
-  const requestAllocation = useCallback((opts?: { pieceId?: string; cityIdx?: number }) => {
-    if (opts?.pieceId) {
-      setSelectedIds((prev) => (prev.includes(opts.pieceId!) ? prev : [...prev, opts.pieceId!]));
-    }
-    setPrefill({
-      pieceId: opts?.pieceId,
-      cityIdx: opts?.cityIdx,
-      timestamp: Date.now(),
-    });
-    setDossierOpen(false);
-    setSearchOpen(false);
-    setFitGuideOpen(false);
-    const target = document.getElementById('concierge');
-    if (target) {
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  }, []);
+  const requestAllocation = useCallback(
+    (opts?: { pieceId?: string; cityIdx?: number; reqType?: 'appointment' | 'swatch' }) => {
+      if (opts?.pieceId) {
+        setSelectedIds((prev) => (prev.includes(opts.pieceId!) ? prev : [...prev, opts.pieceId!]));
+      }
+      setPrefill({
+        pieceId: opts?.pieceId,
+        cityIdx: opts?.cityIdx,
+        reqType: opts?.reqType,
+        timestamp: Date.now(),
+      });
+      setDossierOpen(false);
+      setSearchOpen(false);
+      setFitGuideOpen(false);
+      const target = document.getElementById('concierge');
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    },
+    []
+  );
 
   return (
     <DossierContext.Provider
@@ -110,6 +140,8 @@ export function DossierProvider({ children }: { children: ReactNode }) {
         setFitGuideOpen,
         note,
         setNote,
+        monogram,
+        setMonogram,
         prefill,
         requestAllocation,
       }}

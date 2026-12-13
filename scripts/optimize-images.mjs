@@ -4,6 +4,7 @@ import sharp from 'sharp';
 
 const ROOT = process.cwd();
 const PIECES_DIR = path.join(ROOT, 'public', 'assets', 'pieces');
+const EDITORIAL_DIR = path.join(ROOT, 'public', 'assets', 'editorial');
 const MANIFEST_PATH = path.join(ROOT, 'src', 'content', 'image-manifest.json');
 const AVATAR_SRC = '/Users/ahmedissamramadan/.gemini/antigravity/scratch/NAFIS_Rebranding_2026/02_Visual_Identity_System/assets/Nun_Needle_Logo_Kit/05_Social_Avatars_1024px/NAFIS_Nun_Avatar_Obsidian_Gold.png';
 
@@ -59,7 +60,40 @@ async function processOgAndFavicons() {
   }
 }
 
+async function processEditorial() {
+  if (!fs.existsSync(EDITORIAL_DIR)) return;
+  const files = fs
+    .readdirSync(EDITORIAL_DIR)
+    .filter((f) => f.endsWith('.jpg') && !/-\d+\.jpg$/.test(f));
+
+  for (const file of files) {
+    const fullPath = path.join(EDITORIAL_DIR, file);
+    const baseName = file.replace(/\.jpg$/, '');
+    const meta = await sharp(fullPath).metadata();
+    const srcW = meta.width || 1200;
+    const srcH = meta.height || 900;
+    const maxW = Math.min(srcW, 1200);
+    const widths = [...new Set([480, 768, maxW].filter((w) => w <= srcW))].sort((a, b) => a - b);
+
+    for (const w of widths) {
+      await sharp(fullPath)
+        .resize({ width: w })
+        .webp({ quality: 80 })
+        .toFile(path.join(EDITORIAL_DIR, `${baseName}-${w}.webp`));
+
+      await sharp(fullPath)
+        .resize({ width: w })
+        .jpeg({ quality: 82, mozjpeg: true })
+        .toFile(path.join(EDITORIAL_DIR, `${baseName}-${w}.jpg`));
+    }
+
+    const key = `/assets/editorial/${baseName}`;
+    manifest[key] = { w: srcW, h: srcH, widths };
+  }
+}
+
 await processPieces();
+await processEditorial();
 await processOgAndFavicons();
 fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest, null, 2) + '\n');
 console.log('Generated image manifest:', Object.keys(manifest));

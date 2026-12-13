@@ -55,28 +55,28 @@ export function Hero() {
   }
 
   return (
-    <header id="top" className="relative min-h-svh pt-[72px] lg:pt-0 flex flex-col-reverse lg:grid lg:grid-cols-12">
+    <header id="top" className="relative min-h-svh pt-[72px] lg:pt-0 flex flex-col-reverse justify-end lg:grid lg:grid-cols-12">
       {/* Text column first in DOM on desktop, below portrait on mobile so head is never cropped */}
-      <div className="relative z-10 lg:col-span-5 flex flex-col justify-center bg-obsidian lg:min-h-svh py-12 lg:py-0 px-6 md:px-12 lg:ps-[clamp(24px,6vw,120px)] lg:pe-12 border-t border-plaster/20 lg:border-t-0">
+      <div className="relative z-10 lg:col-span-5 flex flex-col justify-center bg-obsidian lg:min-h-svh py-8 md:py-12 lg:py-0 px-6 md:px-12 lg:ps-[clamp(24px,6vw,120px)] lg:pe-12 border-t border-plaster/20 lg:border-t-0">
         <div>
           <Reveal>
             <img
               src="assets/brand/nun-needle-gold.svg"
               alt={t.meta.title}
-              className="h-12 lg:h-16 w-auto mb-6 lg:mb-8"
+              className="hidden lg:block h-16 w-auto mb-8"
             />
-            <p className="eyebrow text-plaster mb-5">{t.hero.eyebrow}</p>
+            <p className="eyebrow text-plaster mb-4 lg:mb-5">{t.hero.eyebrow}</p>
           </Reveal>
           <Reveal delay={0.12}>
-            <h1 className="f-display display-l text-ivory max-w-[14ch] mb-8 lg:mb-10">
+            <h1 className="f-display display-l text-ivory max-w-[14ch] mb-6 lg:mb-10">
               {t.hero.line}
             </h1>
           </Reveal>
           <Reveal delay={0.24}>
-            <div className="flex flex-col items-start gap-5">
+            <div className="flex flex-col items-start gap-4 lg:gap-5">
               <a
                 href="#concierge"
-                className="inline-flex items-center justify-center gap-4 border border-ivory/40 px-8 py-[18px] f-body text-ivory whitespace-nowrap hover:border-ivory hover:bg-navy transition-colors duration-300"
+                className="inline-flex items-center justify-center gap-4 border border-ivory/40 px-8 py-4 lg:py-[18px] f-body text-ivory whitespace-nowrap hover:border-ivory hover:bg-navy transition-colors duration-300"
               >
                 <span>{t.hero.cta}</span>
                 <ArrowIcon className="w-4 h-4 shrink-0" />
@@ -93,14 +93,14 @@ export function Hero() {
         </div>
       </div>
 
-      {/* Image column: framed cleanly below navbar on mobile, 7 cols inline-end on lg+ */}
-      <div className="relative w-full aspect-[4/5] sm:aspect-[4/3] lg:aspect-auto lg:col-span-7 lg:min-h-svh overflow-hidden">
+      {/* Image column: compact above-the-fold portrait on mobile, 7 cols inline-end on lg+ */}
+      <div className="relative w-full h-[38svh] sm:h-[46svh] lg:h-auto lg:col-span-7 lg:min-h-svh overflow-hidden">
         <div className="h-full w-full hero-scale">
           <ResponsiveImage
             base={heroImg.src!}
             alt={L(heroImg.alt!)}
             sizes="(min-width: 1024px) 58vw, 100vw"
-            focal="50% 12%"
+            focal="50% 10%"
             priority
           />
         </div>

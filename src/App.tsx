@@ -10,6 +10,7 @@ import { FitGuideModal } from './components/FitGuideModal';
 import { Hero } from './components/Hero';
 import { House } from './components/House';
 import { Collection } from './components/Collection';
+import { SwatchBox } from './components/SwatchBox';
 import { Ritual } from './components/Ritual';
 import { Salons } from './components/Salons';
 import { Concierge } from './components/Concierge';
@@ -37,6 +38,7 @@ export function App() {
       <main id="main">
         <House />
         <Collection />
+        <SwatchBox />
         <Ritual />
         <Salons />
         <Concierge />
