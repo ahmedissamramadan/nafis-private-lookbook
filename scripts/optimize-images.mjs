@@ -46,10 +46,13 @@ async function processPieces() {
 }
 
 async function processOgAndFavicons() {
-  const heroSrc = path.join(PIECES_DIR, '01_midnight_accord', 'hero.jpg');
+  const bannerSrc = path.join(EDITORIAL_DIR, 'wahid-banner-color.jpg');
+  const heroSrc = fs.existsSync(bannerSrc)
+    ? bannerSrc
+    : path.join(PIECES_DIR, '01_midnight_accord', 'hero.jpg');
   if (fs.existsSync(heroSrc)) {
     await sharp(heroSrc)
-      .resize({ width: 1200, height: 630, fit: 'cover', position: 'north' })
+      .resize({ width: 1200, height: 630, fit: 'cover', position: 'attention' })
       .jpeg({ quality: 82, mozjpeg: true })
       .toFile(path.join(ROOT, 'public', 'og-image.jpg'));
   }
@@ -72,7 +75,7 @@ async function processEditorial() {
     const meta = await sharp(fullPath).metadata();
     const srcW = meta.width || 1200;
     const srcH = meta.height || 900;
-    const maxW = Math.min(srcW, 1200);
+    const maxW = Math.min(srcW, 1600);
     const widths = [...new Set([480, 768, maxW].filter((w) => w <= srcW))].sort((a, b) => a - b);
 
     for (const w of widths) {

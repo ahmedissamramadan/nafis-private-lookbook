@@ -1,6 +1,13 @@
 {
   "_scarcityRationale": "see implementation_plan.md section 11",
-  "heroFilm": null,
+  "heroFilm": {
+    "src": "/assets/film/hero-wahid.mp4",
+    "poster": "/assets/editorial/wahid-banner-color",
+    "alt": {
+      "ar": "فيلم استوديو صامت لوحيد حسن ببدلة الميثاق الليلي من دار نفيس",
+      "en": "Silent studio film of Wahid Hassan wearing The Midnight Accord by NAFIS"
+    }
+  },
   "collection": {
     "name": {
       "ar": "الهيبة الهادئة",
@@ -10,6 +17,51 @@
       "ar": "شتاء 2026",
       "en": "Winter 2026"
     }
+  },
+  "studioPresence": {
+    "panorama": {
+      "src": "/assets/editorial/wahid-panorama",
+      "focal": "50% 25%",
+      "aspect": "21/9",
+      "caption": {
+        "ar": "الرواق الحجري · المعطف السيادي في ضوء النهار الطبيعي",
+        "en": "The Limestone Gallery · The Sovereign Overcoat in natural daylight"
+      },
+      "alt": {
+        "ar": "لقطة بانورامية معمارية لوحيد حسن بالمعطف السيادي داخل رواق حجري مضاء بنور النهار",
+        "en": "Architectural 21:9 panorama of Wahid Hassan walking in The Sovereign Overcoat across a sunlit limestone gallery"
+      }
+    },
+    "plates": [
+      {
+        "id": "salon_color",
+        "src": "/assets/editorial/wahid-banner-color",
+        "focal": "72% 20%",
+        "aspect": "16/9",
+        "caption": {
+          "ar": "الصالون الخاص · الميثاق الليلي بين الترافرتين وخشب الجوز",
+          "en": "The Private Salon · The Midnight Accord between travertine and walnut"
+        },
+        "alt": {
+          "ar": "بانر عريض بالألوان لوحيد حسن ببدلة الميثاق الليلي داخل صالون معماري من الترافرتين والجوز",
+          "en": "Wide color banner of Wahid Hassan in The Midnight Accord inside a travertine and walnut architectural salon"
+        }
+      },
+      {
+        "id": "silver_gelatin",
+        "src": "/assets/editorial/wahid-banner-bw",
+        "focal": "68% 20%",
+        "aspect": "16/9",
+        "caption": {
+          "ar": "أرشيف الفضة والجيلاتين · دراسة صامتة للخط والظل",
+          "en": "Silver Gelatin Archive · A quiet study of line and shadow"
+        },
+        "alt": {
+          "ar": "بورتريه فني بالأبيض والأسود الفضي لوحيد حسن بالمعطف السيادي",
+          "en": "Fine art silver gelatin monochrome portrait of Wahid Hassan in The Sovereign Overcoat"
+        }
+      }
+    ]
   },
   "pieces": [
     {
@@ -35,8 +87,16 @@
           "src": "/assets/pieces/01_midnight_accord/hero",
           "focal": "50% 15%",
           "alt": {
-            "ar": "مقتنٍ يرتدي بدلة الميثاق الليلي بصفين من الأزرار باللون الكحلي الليلي",
-            "en": "A collector wearing The Midnight Accord double-breasted suit in midnight navy"
+            "ar": "وحيد حسن يرتدي بدلة الميثاق الليلي بصفين من الأزرار باللون الكحلي الليلي",
+            "en": "Wahid Hassan wearing The Midnight Accord double-breasted suit in midnight navy"
+          }
+        },
+        "studio": {
+          "src": "/assets/pieces/01_midnight_accord/studio",
+          "focal": "50% 18%",
+          "alt": {
+            "ar": "لقطة استوديو لوحيد حسن أثناء ضبط كم بدلة الميثاق الليلي في ضوء النافذة",
+            "en": "Candid studio photograph of Wahid Hassan adjusting the cuff of The Midnight Accord in natural window light"
           }
         },
         "blueprint": {
@@ -78,7 +138,7 @@
           "en": "6x2 double-breasted, matte dark horn buttons."
         },
         "pockets": {
-          "ar": "جيب صدري بارشيتا وجيبان جانبيان بحواف مخفية.",
+          "ar": "جيوب جانبية بغطاء نظيف وجيب صدر مائل.",
           "en": "Barchetta chest pocket, jetted hip pockets."
         },
         "lining": {
@@ -114,8 +174,16 @@
           "src": "/assets/pieces/02_obsidian_nocturne/hero",
           "focal": "50% 15%",
           "alt": {
-            "ar": "مقتنٍ يرتدي سترة سكون المخمل الحريري بلون الأوبسيديان بياقة شال من الغروغران المطفي",
-            "en": "A collector wearing the Obsidian Nocturne silk velvet dinner jacket with a matte grosgrain shawl lapel"
+            "ar": "وحيد حسن يرتدي سترة سكون المخمل السوداء بياقة غروغران مطفية",
+            "en": "Wahid Hassan wearing the Obsidian Nocturne black silk velvet evening jacket"
+          }
+        },
+        "studio": {
+          "src": "/assets/pieces/02_obsidian_nocturne/studio",
+          "focal": "50% 18%",
+          "alt": {
+            "ar": "لقطة إضاءة داكنة لوحيد حسن يمسك بياقة سترة سكون المخمل في الاستوديو",
+            "en": "Chiaroscuro studio portrait of Wahid Hassan adjusting the grosgrain lapel of Obsidian Nocturne"
           }
         },
         "blueprint": {
@@ -130,7 +198,7 @@
           "src": "/assets/pieces/02_obsidian_nocturne/macro",
           "focal": "50% 50%",
           "alt": {
-            "ar": "لقطة مقربة لالتقاء المخمل الحريري بياقة الغروغران والزر المكسو بالحرير",
+            "ar": "لقطة مقربة لملمس المخمل الحريري وحافة الغروغران المطفية",
             "en": "Close-up of the obsidian silk velvet meeting the matte grosgrain shawl lapel and silk-covered button"
           }
         }
@@ -193,8 +261,16 @@
           "src": "/assets/pieces/03_smoked_cashmere/hero",
           "focal": "50% 15%",
           "alt": {
-            "ar": "مقتنٍ يرتدي سترة الوقار الدافئ من الكشمير الخالص بلون الجوز المدخن فوق تريكو رمادي دافئ",
-            "en": "A collector wearing The Smoked Cashmere unconstructed jacket in smoked walnut over warm grey knitwear"
+            "ar": "وحيد حسن يرتدي جاكيت الوقار الدافئ من الكشمير الجوزي المدخن",
+            "en": "Wahid Hassan wearing The Smoked Cashmere jacket in smoked walnut"
+          }
+        },
+        "studio": {
+          "src": "/assets/pieces/03_smoked_cashmere/studio",
+          "focal": "50% 18%",
+          "alt": {
+            "ar": "لقطة استوديو لوحيد حسن بجاكيت الوقار الدافئ في ضوء النهار",
+            "en": "Studio photograph of Wahid Hassan in The Smoked Cashmere jacket in natural light"
           }
         },
         "blueprint": {
@@ -209,7 +285,7 @@
           "src": "/assets/pieces/03_smoked_cashmere/macro",
           "focal": "50% 50%",
           "alt": {
-            "ar": "لقطة مقربة لوبر الكشمير الخالص بوزن 340 جراماً والغرزة اليدوية وزر القرن المطفي",
+            "ar": "لقطة مقربة لوبر الكشمير الجوزي وغرزة اليد الدقيقة",
             "en": "Close-up of the 340 GSM smoked walnut cashmere nap, hand-pick stitching and matte horn button"
           }
         }
@@ -246,6 +322,164 @@
         "trousers": {
           "ar": "فلانيل من الصوف والكشمير (310 جرامات)، خصر بمشابك جانبية، طية أمامية واحدة، وثنية سفلية 4.5 سم.",
           "en": "Wool-cashmere flannel (310 GSM), side-adjuster waist, single forward pleat, 4.5 cm turn-up."
+        }
+      }
+    },
+    {
+      "id": "06_sovereign_overcoat",
+      "number": "06",
+      "name": {
+        "ar": "المعطف السيادي",
+        "en": "The Sovereign Overcoat"
+      },
+      "line": {
+        "ar": "الشتاء المعماري",
+        "en": "Architectural Outerwear"
+      },
+      "intro": {
+        "ar": "معطف شتوي مزدوج الصدر بقوام ثقيل يحسم الحضور من مسافة عشرة أمتار. صوف بكر وكشمير بلون الفحم الليلي، بثلاث قطع مرقمة فقط.",
+        "en": "A double-breasted winter overcoat of commanding weight that establishes presence from ten meters. Virgin wool and cashmere in obsidian charcoal, limited to three numbered pieces."
+      },
+      "editionCap": 3,
+      "allocated": 1,
+      "proposed": [],
+      "images": {
+        "hero": {
+          "src": "/assets/pieces/06_sovereign_overcoat/hero",
+          "focal": "50% 15%",
+          "alt": {
+            "ar": "وحيد حسن يرتدي المعطف السيادي المزدوج الصدر بلون الفحم الليلي",
+            "en": "Wahid Hassan wearing The Sovereign Overcoat in obsidian charcoal"
+          }
+        },
+        "studio": {
+          "src": "/assets/pieces/06_sovereign_overcoat/studio",
+          "focal": "50% 15%",
+          "alt": {
+            "ar": "لقطة كاملة لوحيد حسن في خطوة هادئة مرتدياً المعطف السيادي",
+            "en": "Full-length studio stride of Wahid Hassan in The Sovereign Overcoat"
+          }
+        },
+        "macro": {
+          "src": "/assets/pieces/06_sovereign_overcoat/macro",
+          "focal": "50% 50%",
+          "alt": {
+            "ar": "لقطة مقربة لغرزة اليد على ياقة المعطف السيادي وزر القرن المطفي",
+            "en": "Close-up of hand pick-stitching and matte horn button on The Sovereign Overcoat"
+          }
+        }
+      },
+      "atelier": {
+        "fabric": {
+          "ar": "صوف بكر إيطالي 85% وكشمير 15% بوزن 540 جراماً بلون فحمي ليلي عميق.",
+          "en": "85% Italian virgin wool and 15% cashmere, 540 GSM, in deep obsidian charcoal."
+        },
+        "construction": {
+          "ar": "بناء داخلي ثقيل عائم مهيأ للارتداء فوق البدلة الكاملة بانسياب تام.",
+          "en": "Full floating overcoat canvas engineered to glide cleanly over formal suiting."
+        },
+        "shoulder": {
+          "ar": "كتف مقعّر معماري بامتداد محسوب يرسّخ خط المعطف.",
+          "en": "Commanding concave architectural shoulder calibrated for layered tailoring."
+        },
+        "lapel": {
+          "ar": "ياقة عريضة مقوّسة بحافة مخيطة باليد.",
+          "en": "Wide sculpted peak lapel finished with hand pick-stitching."
+        },
+        "closure": {
+          "ar": "صفّان 6×2 من أزرار القرن الطبيعي الداكن المطفي.",
+          "en": "6x2 double-breasted closure with matte dark natural horn buttons."
+        },
+        "pockets": {
+          "ar": "جيوب جانبية عميقة بغطاء وجيب صدر علوي منحوت.",
+          "en": "Deep flapped hip pockets and a sculpted upper welt pocket."
+        },
+        "lining": {
+          "ar": "بطانة بيمبرغ كوبرو فحمية تحمل ختم النون والإبرة ورقم الإصدار واسم المقتني.",
+          "en": "Charcoal Bemberg cupro lining with the Nun & Needle seal, edition number and the collector's name."
+        },
+        "trousers": {
+          "ar": "مُصمَّم للارتداء فوق بدلة الميثاق الليلي أو بنطلون الفلانيل الشتوي.",
+          "en": "Engineered to layer cleanly over The Midnight Accord or winter flannel trousers."
+        }
+      }
+    },
+    {
+      "id": "07_private_travel_jacket",
+      "number": "07",
+      "name": {
+        "ar": "سترة السفر الخاص",
+        "en": "The Private Travel Jacket"
+      },
+      "line": {
+        "ar": "التنقّل الخاص",
+        "en": "Private Transit"
+      },
+      "intro": {
+        "ar": "مفصّلة لرحلات التنقل الطويلة بين العواصم دون تنازل عن هيبة الخط. صوف وكشمير ممشّط يقاوم التجعّد بخمس قطع مرقمة.",
+        "en": "Tailored for long-haul transit between capitals without sacrificing architectural line. Crease-resilient brushed wool-cashmere in five numbered pieces."
+      },
+      "editionCap": 5,
+      "allocated": 2,
+      "proposed": [],
+      "images": {
+        "hero": {
+          "src": "/assets/pieces/07_private_travel_jacket/hero",
+          "focal": "50% 15%",
+          "alt": {
+            "ar": "وحيد حسن يرتدي سترة السفر الخاص باللون الكحلي الليلي الممشط",
+            "en": "Wahid Hassan wearing The Private Travel Jacket in brushed midnight navy"
+          }
+        },
+        "studio": {
+          "src": "/assets/pieces/07_private_travel_jacket/studio",
+          "focal": "50% 18%",
+          "alt": {
+            "ar": "لقطة استوديو لوحيد حسن يغلق زر سترة السفر الخاص في ضوء النهار",
+            "en": "Candid studio shot of Wahid Hassan fastening The Private Travel Jacket in natural daylight"
+          }
+        },
+        "macro": {
+          "src": "/assets/pieces/07_private_travel_jacket/macro",
+          "focal": "50% 50%",
+          "alt": {
+            "ar": "لقطة مقربة لياقة سترة السفر الخاص وزر القرن وحياكة غطاء الجيب",
+            "en": "Macro view of collar roll, matte horn button and hand-finished pocket flap on The Private Travel Jacket"
+          }
+        }
+      },
+      "atelier": {
+        "fabric": {
+          "ar": "صوف ميرينو ممشّط وكشمير بوزن 360 جراماً بلون كحلي ليلي مقاوم للتجعّد.",
+          "en": "Brushed merino wool and cashmere, 360 GSM, crease-resilient matte midnight navy."
+        },
+        "construction": {
+          "ar": "بناء نصف مبطن خفيف مع كتف معماري يحفظ الثبات طوال الرحلة.",
+          "en": "Half-lined lightweight canvas construction retaining sharp line through transit."
+        },
+        "shoulder": {
+          "ar": "كتف متوازن بمرونة حركة عالية وخط علوي نظيف.",
+          "en": "Structured yet supple travel shoulder with clean upper silhouette."
+        },
+        "lapel": {
+          "ar": "ياقة قائمة قابلة للثني بإتقان مع غرزة يدوية هادئة.",
+          "en": "Stand-to-roll tailored collar with quiet hand-stitched edge."
+        },
+        "closure": {
+          "ar": "صف واحد بأزرار قرن داكن مطفي متناغمة اللون.",
+          "en": "Single-breasted tonal matte dark horn buttons."
+        },
+        "pockets": {
+          "ar": "أربعة جيوب خارجية بأغطية منظمة وجيوب داخلية لوثائق السفر.",
+          "en": "Four architectural flapped pockets plus concealed interior passport pockets."
+        },
+        "lining": {
+          "ar": "نصف بطانة من بيمبرغ كوبرو كحلية تحمل ختم النون والإبرة ورقم الإصدار واسم المقتني.",
+          "en": "Half-lined in navy Bemberg cupro with the Nun & Needle seal, edition number and the collector's name."
+        },
+        "trousers": {
+          "ar": "متناسقة مع بنطلون السفر من الصوف المرن بمشابك جانبية.",
+          "en": "Paired with high-twist wool travel trousers with side adjusters."
         }
       }
     }

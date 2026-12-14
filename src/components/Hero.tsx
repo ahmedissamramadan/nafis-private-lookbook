@@ -1,29 +1,45 @@
+import { useState } from 'react';
 import { useReducedMotion } from 'motion/react';
 import collection from '../content/collection.json';
+import manifest from '../content/image-manifest.json';
 import { useLang } from '../i18n/LanguageProvider';
 import { ResponsiveImage } from './ResponsiveImage';
 import { Reveal } from './Reveal';
 import { ArrowIcon } from './icons';
 
+type ManifestEntry = { w: number; h: number; widths: number[] };
+const manifestMap = manifest as Record<string, ManifestEntry>;
+
 export function Hero() {
   const { t, L } = useLang();
   const reduced = useReducedMotion();
+  const [filmFailed, setFilmFailed] = useState(false);
   const heroPiece = collection.pieces[0];
   const heroImg = heroPiece.images.hero;
+  const heroFilm = collection.heroFilm;
 
-  if (collection.heroFilm) {
+  if (heroFilm?.src && !filmFailed) {
+    const posterBase = heroFilm.poster || heroImg.src!;
+    const posterEntry = manifestMap[posterBase];
+    const posterMaxW = posterEntry ? posterEntry.widths[posterEntry.widths.length - 1] : 1200;
+    const posterSrc = `${posterBase.replace(/^\//, '')}-${posterMaxW}.jpg`;
+    const filmSrc = heroFilm.src.replace(/^\//, '');
+
     return (
-      <header id="top" className="relative min-h-svh flex items-center justify-center pt-[72px]">
+      <header id="top" className="relative min-h-svh flex items-center justify-center pt-[72px] overflow-hidden">
         <video
           className="absolute inset-0 h-full w-full object-cover"
-          src={collection.heroFilm}
-          poster="assets/pieces/01_midnight_accord/hero-896.jpg"
+          src={filmSrc}
+          poster={posterSrc}
           muted
           loop
           playsInline
           autoPlay={!reduced}
+          preload="metadata"
+          aria-label={L(heroFilm.alt)}
+          onError={() => setFilmFailed(true)}
         />
-        <div className="absolute inset-0 bg-obsidian/45" aria-hidden="true" />
+        <div className="absolute inset-0 bg-obsidian/50" aria-hidden="true" />
         <div className="relative z-10 container-x text-center flex flex-col items-center">
           <Reveal>
             <img src="assets/brand/nun-needle-gold.svg" alt={t.meta.title} className="h-16 w-auto mb-6 mx-auto" />

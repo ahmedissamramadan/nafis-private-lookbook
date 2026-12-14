@@ -9,12 +9,12 @@
     ]
   },
   "/assets/pieces/01_midnight_accord/hero": {
-    "w": 896,
-    "h": 1200,
+    "w": 864,
+    "h": 1152,
     "widths": [
       480,
       768,
-      896
+      864
     ]
   },
   "/assets/pieces/01_midnight_accord/macro": {
@@ -24,6 +24,15 @@
       480,
       768,
       1200
+    ]
+  },
+  "/assets/pieces/01_midnight_accord/studio": {
+    "w": 864,
+    "h": 1152,
+    "widths": [
+      480,
+      768,
+      864
     ]
   },
   "/assets/pieces/02_obsidian_nocturne/blueprint": {
@@ -36,12 +45,12 @@
     ]
   },
   "/assets/pieces/02_obsidian_nocturne/hero": {
-    "w": 896,
-    "h": 1200,
+    "w": 864,
+    "h": 1152,
     "widths": [
       480,
       768,
-      896
+      864
     ]
   },
   "/assets/pieces/02_obsidian_nocturne/macro": {
@@ -51,6 +60,15 @@
       480,
       768,
       1200
+    ]
+  },
+  "/assets/pieces/02_obsidian_nocturne/studio": {
+    "w": 864,
+    "h": 1152,
+    "widths": [
+      480,
+      768,
+      864
     ]
   },
   "/assets/pieces/03_smoked_cashmere/blueprint": {
@@ -63,12 +81,12 @@
     ]
   },
   "/assets/pieces/03_smoked_cashmere/hero": {
-    "w": 896,
-    "h": 1200,
+    "w": 864,
+    "h": 1152,
     "widths": [
       480,
       768,
-      896
+      864
     ]
   },
   "/assets/pieces/03_smoked_cashmere/macro": {
@@ -80,13 +98,76 @@
       1200
     ]
   },
+  "/assets/pieces/03_smoked_cashmere/studio": {
+    "w": 864,
+    "h": 1152,
+    "widths": [
+      480,
+      768,
+      864
+    ]
+  },
+  "/assets/pieces/06_sovereign_overcoat/hero": {
+    "w": 864,
+    "h": 1152,
+    "widths": [
+      480,
+      768,
+      864
+    ]
+  },
+  "/assets/pieces/06_sovereign_overcoat/macro": {
+    "w": 1152,
+    "h": 864,
+    "widths": [
+      480,
+      768,
+      1152
+    ]
+  },
+  "/assets/pieces/06_sovereign_overcoat/studio": {
+    "w": 864,
+    "h": 1152,
+    "widths": [
+      480,
+      768,
+      864
+    ]
+  },
+  "/assets/pieces/07_private_travel_jacket/hero": {
+    "w": 864,
+    "h": 1152,
+    "widths": [
+      480,
+      768,
+      864
+    ]
+  },
+  "/assets/pieces/07_private_travel_jacket/macro": {
+    "w": 1152,
+    "h": 864,
+    "widths": [
+      480,
+      768,
+      1152
+    ]
+  },
+  "/assets/pieces/07_private_travel_jacket/studio": {
+    "w": 864,
+    "h": 1152,
+    "widths": [
+      480,
+      768,
+      864
+    ]
+  },
   "/assets/editorial/atelier-craft": {
     "w": 1344,
     "h": 756,
     "widths": [
       480,
       768,
-      1200
+      1344
     ]
   },
   "/assets/editorial/salon-cairo": {
@@ -123,6 +204,33 @@
       480,
       768,
       1152
+    ]
+  },
+  "/assets/editorial/wahid-banner-bw": {
+    "w": 1344,
+    "h": 756,
+    "widths": [
+      480,
+      768,
+      1344
+    ]
+  },
+  "/assets/editorial/wahid-banner-color": {
+    "w": 1344,
+    "h": 756,
+    "widths": [
+      480,
+      768,
+      1344
+    ]
+  },
+  "/assets/editorial/wahid-panorama": {
+    "w": 1344,
+    "h": 576,
+    "widths": [
+      480,
+      768,
+      1344
     ]
   }
 }

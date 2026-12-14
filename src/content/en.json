@@ -85,6 +85,7 @@
     "gauge": "{remaining} of {cap} remaining for allocation",
     "shots": {
       "hero": "Editorial portrait",
+      "studio": "Studio session",
       "blueprint": "Technical plate",
       "macro": "Craft macro"
     },
@@ -235,6 +236,13 @@
     "copyMessage": "Copy message",
     "copied": "Copied",
     "newRequest": "Prepare another request"
+  },
+  "studioPresence": {
+    "eyebrow": "House Presence",
+    "title": "House Presence · The Studio Session",
+    "subtitle": "A quiet visual study of drape and natural composure on Wahid Hassan, free of ornament or noise.",
+    "modelCredit": "Official House Model · Wahid Hassan",
+    "expandLabel": "View full plate"
   },
   "footer": {
     "appointment": "By appointment only",

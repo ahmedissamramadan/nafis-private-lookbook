@@ -12,6 +12,8 @@ import { ResponsiveImage } from './ResponsiveImage';
 import { Reveal } from './Reveal';
 import { ArrowIcon, BookmarkIcon, PlusIcon, RulerIcon } from './icons';
 
+type SlotKey = 'hero' | 'studio' | 'macro' | 'blueprint';
+
 type ImageSlot = {
   src?: string;
   focal?: string;
@@ -45,14 +47,14 @@ export function Collection() {
 
   const openLightbox = (
     piece: (typeof collection.pieces)[number],
-    clickedSlot: 'hero' | 'blueprint' | 'macro'
+    clickedSlot: SlotKey
   ) => {
-    const order: Array<'hero' | 'blueprint' | 'macro'> = ['hero', 'blueprint', 'macro'];
+    const order: SlotKey[] = ['hero', 'studio', 'macro', 'blueprint'];
     const items: LightboxItem[] = [];
     let targetIdx = 0;
 
     for (const key of order) {
-      const slot = piece.images[key] as ImageSlot;
+      const slot = (piece.images as Record<string, ImageSlot | undefined>)[key];
       if (slot && !slot.placeholder && slot.src) {
         if (key === clickedSlot) targetIdx = items.length;
         items.push({
@@ -72,11 +74,12 @@ export function Collection() {
 
   const renderSlot = (
     piece: (typeof collection.pieces)[number],
-    slotKey: 'hero' | 'blueprint' | 'macro',
+    slotKey: SlotKey,
     aspectClass: string,
     sizes: string
   ) => {
-    const slot = piece.images[slotKey] as ImageSlot;
+    const slot = (piece.images as Record<string, ImageSlot | undefined>)[slotKey];
+    if (!slot) return null;
     const shotTitle = t.collection.shots[slotKey];
     const isBlueprint = slotKey === 'blueprint';
 
@@ -174,12 +177,13 @@ export function Collection() {
           </div>
         </Reveal>
 
-        {/* Edition Index Overview: Horizontal swipe strip on mobile, 3-column grid on md+ */}
-        <div className="flex md:grid md:grid-cols-3 gap-5 md:gap-8 overflow-x-auto md:overflow-visible snap-x snap-mandatory pb-4 md:pb-0 -mx-6 px-6 md:mx-0 md:px-0">
+        {/* Edition Index Overview: Horizontal swipe strip on mobile, responsive grid on md+ */}
+        <div className="flex md:grid md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8 overflow-x-auto md:overflow-visible snap-x snap-mandatory pb-4 md:pb-0 -mx-6 px-6 md:mx-0 md:px-0">
           {collection.pieces.map((piece) => {
             const remaining = Math.max(0, piece.editionCap - piece.allocated);
             const saved = hasPiece(piece.id);
             const isDimmed = filterId !== null && filterId !== piece.id;
+            const hoverSlot = (piece.images as Record<string, ImageSlot | undefined>).studio ?? piece.images.macro;
             return (
               <div
                 key={piece.id}
@@ -195,15 +199,17 @@ export function Collection() {
                     focal="50% 8%"
                     className="transition-opacity duration-700 ease-out group-hover:opacity-0"
                   />
-                  <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-700 ease-out">
-                    <ResponsiveImage
-                      base={piece.images.macro.src}
-                      alt={L(piece.images.macro.alt)}
-                      sizes="(min-width: 768px) 30vw, 100vw"
-                      focal={piece.images.macro.focal}
-                      className="transition-transform duration-700 ease-out group-hover:scale-[1.03]"
-                    />
-                  </div>
+                  {hoverSlot?.src && (
+                    <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-700 ease-out">
+                      <ResponsiveImage
+                        base={hoverSlot.src}
+                        alt={L(hoverSlot.alt!)}
+                        sizes="(min-width: 768px) 30vw, 100vw"
+                        focal={hoverSlot.focal ?? '50% 15%'}
+                        className="transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                      />
+                    </div>
+                  )}
                   <div className="absolute inset-x-0 bottom-0 bg-obsidian/90 border-t border-plaster/20 px-4 py-3 flex items-center justify-between gap-2 translate-y-full group-hover:translate-y-0 group-focus-within:translate-y-0 transition-transform duration-300">
                     <a
                       href={`#piece-${piece.number}`}
@@ -272,14 +278,23 @@ export function Collection() {
       </div>
 
       {visiblePieces.map((piece, idx) => {
-        const reverseOrder = idx === 1;
+        const reverseOrder = idx % 2 === 1;
         const saved = hasPiece(piece.id);
+        const secondaryKeys: SlotKey[] = (['studio', 'macro', 'blueprint'] as SlotKey[]).filter(
+          (k) => Boolean((piece.images as Record<string, ImageSlot | undefined>)[k])
+        );
         const imagesCol = (
           <div className="lg:col-span-7 flex flex-col gap-8">
             {renderSlot(piece, 'hero', 'aspect-[3/4]', '(min-width: 1024px) 55vw, 100vw')}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {renderSlot(piece, 'blueprint', 'aspect-[4/3]', '(min-width: 1024px) 26vw, 100vw')}
-              {renderSlot(piece, 'macro', 'aspect-[4/3]', '(min-width: 1024px) 26vw, 100vw')}
+              {secondaryKeys.map((key) =>
+                renderSlot(
+                  piece,
+                  key,
+                  key === 'studio' ? 'aspect-[3/4]' : 'aspect-[4/3]',
+                  '(min-width: 1024px) 26vw, 100vw'
+                )
+              )}
             </div>
           </div>
         );
